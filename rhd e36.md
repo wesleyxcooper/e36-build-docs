@@ -77,6 +77,7 @@
 - **POD install:** the E36 wires in at the cluster (the MQS adapter is for E46, E8X, E9X and 1999+ E39 / E38 / E53); E36 adapters in the box let it replace a stock temp or fuel gauge; 4 analog inputs; 52 mm AMOLED; 100+ units sold since the April 2026 launch ([Gauge.S POD page](https://shop.sorek.uk/products/gauge-s-pod-52mm)).
 - **Videos:** [Gauge.S E36 features and install, by sorek](https://www.youtube.com/watch?v=v5P81D6qujs); [E36 POD install, by pazi88](https://www.youtube.com/watch?v=A5x-d_B_Ag4) (linked from the POD page); [sorek's Instagram reel crediting pazi88's install tutorial](https://www.instagram.com/p/DgC_genIxnx/) (the caption says E36 cluster; the narration says E30 cluster, so rely on the YouTube video for the E36).
 - **Owner endorsement:** James Pickering (e36jp) calls it a must-have for data logging and seeing live info on track in an E36 or E46, and says link cables are coming ([Instagram](https://www.instagram.com/p/DgADfCbtKc7/)).
+- **Owner testimonial and POD install walkthrough (E46 drift car):** Nath fitted the POD behind the E46 cluster using the E46 adapter and the longer ribbon cable, then pinned the Gauge.S harness into the cluster connector; he reports accurate engine temps where the stock coolant gauge sits mid-range across a wide span, and reads oil temp from the ECU. Test the unit on USB-C power before fitting; the wiki lists the pins ([Instagram](https://www.instagram.com/p/Df-CSrExxGQ/), [Gauge.S wiki](https://wiki.sorek.uk/)).
 
 **PST-F1 Wiring and Mounting Notes:**
 
