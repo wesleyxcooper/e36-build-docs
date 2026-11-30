@@ -134,8 +134,8 @@ Left/right and driver/passenger are LHD-centric and ambiguous in an RHD build. A
 - [ ] 🔧 **Install VAC Motorsports billet differential cover** during Phase 1 subframe-out window   [DRIVETRAIN · DIFFERENTIAL]
   - Diff is already exposed while trailing arms and halfshafts are out — ~30 min incremental
   - Steps: drain gear oil → unbolt old cover → clean mating surface → install billet cover → transfer speed sensor → refill with gear oil. No internal diff disassembly.
-  - Benefits: increased fluid capacity + cooling fins (LSD clutch pack protection during sustained drifting), temp sensor port (MaxxECU analog input for diff temp logging), AN fittings for future external cooler, reinforced mounting ears (eliminates OEM cast ear failure mode)
-  - Source: [VAC Motorsports Philadelphia](https://store.vacmotorsports.com/) — local (2501 Snyder Ave, 215-462-4666). ~$150–200 est. Compatible with 188mm Euro 328i diff.
+  - Benefits: increased fluid capacity + cooling fins (LSD clutch pack protection during sustained drifting), temp sensor port (MaxxECU analog input for diff temp logging), AN fittings for future external cooler, 6061-T6 billet that VAC states is stronger than the cast factory cover (VAC does not claim reinforced ears; see the cover brace discussion in `E36_Enhancements_SideProjects.md`, Drivetrain)
+  - Source: [VAC Motorsports Philadelphia](https://store.vacmotorsports.com/) — local (2501 Snyder Ave, 215-462-4666). **$1,149.95** ([VAC product page](https://store.vacmotorsports.com/vac-motorsports-billet-differential-cover-bmw-e36-p4980.aspx); +$29.90 for -8AN fittings, +$59.95 for aluminum front bushing). Compatible with 188mm Euro 328i diff.
 
 ### Front Suspension Geometry  [SUSPENSION · STEERING]
 
@@ -281,12 +281,19 @@ Left/right and driver/passenger are LHD-centric and ambiguous in an RHD build. A
   - > **Dodge 2WD "Truck" path:** Connection is 1350 U-joint via OEM Dodge flange PN `68417910AA` — NOT a guibo. Specify "Dodge 8HP70 RWD output" when ordering. [SLG "RAM 1350" yoke adapter](https://www.seemslegitgarage.com/product-page/3102-42x-t35-alfy-07-flange-yokes) ($70 billet, $70 cast) bolts direct to the 2WD output flange; SLG's custom shaft billet adapter interfaces to this.
   - > **BMW N57/N63 path:** 96mm guibo flange on trans → BMW guibo (flex disc) → driveshaft. Specify "BMW 8HP70 N57" or "N63" when ordering.
 - [ ] ✅ **Verify differential** — stock Euro non-M 328i diff is **188mm case, 3.46** and is directly compatible with Born2Drift halfshaft kit. No swap needed unless upgrading ratio.
-  - If upgrading to 3.15 for ratio preference: source Euro M3 S50 diff (188mm) only. ⚠️ US M3 S52 diff may be 210mm — NOT Born2Drift compatible. Field ID: **6 side cap bolts = 188mm ✓, 8 bolts = 210mm ✗**
+  - If upgrading to 3.15 for ratio preference: source a Euro M3 3.0 (S50) diff (188mm). A US M3 (S52) diff is also 188mm, typically 3.23 manual ([RallyRoad](https://rallyroad.net/products/e36bullet-proofdifferentialconversion), [projekt36](https://projekt36.com/guides/bmw-e36-differential-guide-168-188-swap-compatibility/)). ⚠️ The Euro M3 3.2 (S50B32) diff is 210mm — NOT Born2Drift compatible. Field ID: **6 side cap bolts = 188mm ✓, 8 bolts = 210mm ✗**
   - If swapping: drain fluid first. Torque output flange nut to spec — some use a crush washer, verify for your unit.
 - [ ] 🔧 **Install Born2Drift Heavy Duty E36 Halfshaft Kit** ([born2drift.net](https://www.born2drift.net/products/bmw-e36-rear-halfshafts-kit-drift-track-axles-heavy-duty)) — **€1,099 (~$1,190)** — install with trailing arms at Phase 1 subframe-out work
   - Includes 2 driveshafts + 2 diff adapters + 2 hub adapters
   - Confirmed: Euro 328i 3.46 diff (188mm) + US M3 trailing arms (M3 hubs OD 75mm / ID 42mm match) — fully compatible
   - > ⚠️ **Pitfall:** Do not reinstall trailing arms without the halfshaft kit installed — you'll have to pull them again to install later.
+- [ ] 🔧 **Install Garagistic Billet Differential Brace + M14 bolt** ([garagistic.com](https://www.garagistic.com/products/e36-billet-differential-mount)) — **$217.50** — install in the Phase 1 subframe-out window
+  - Support diff, remove old bolt, sag subframe, drill 2 holes using the brace as the template, install sandwich plate, torque. [Install article](https://garagistic.zendesk.com/hc/en-us/articles/45077976264087-Heavy-Duty-Differential-Brace-Installation)
+  - Drill the two pilot dimples through with an **11/32" bit** per the [install video](https://www.instagram.com/p/DgTnS3DBwNt/), as evenly as possible. The Garagistic article leaves the bit size blank.
+  - > ⚠️ **Pitfall:** Verify the bit size against the brace holes before drilling the subframe.
+  - Revshift full poly kit already includes the diff bushings with bolts, so order the bolt-only Garagistic variant.
+- [ ] 🔧 **Install Garagistic Adjustable Rear Lower Camber Arms** `33326770813` ([garagistic.com](https://www.garagistic.com/products/e36-e46-garagistic-adjustable-rear-camber-arms-33326770813)) — **$331.50/pair** — install in the same subframe-out window; keep OEM eccentric hardware `33326863853` / `33326760363`
+  - Pre-set arm length near final. Orient the longer part of the spherical bearing toward the rear of the car ([install video](https://www.instagram.com/p/DgTnS3DBwNt/)).
 
 ### Fuel System  [FUEL]
 - [ ] ✅ Install Aeromotive 13129 FPR (return-style, adjustable)

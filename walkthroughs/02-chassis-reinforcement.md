@@ -41,7 +41,7 @@
 
 4. 🏭 Weld RTAB pocket reinforcement plates (BimmerWorld kit).
 
-5. With the rear subframe still out, complete trailing arm swap, halfshaft kit install, and VAC diff cover swap per 03-suspension before reassembly. Do not close up the rear until all three of those tasks are confirmed complete.
+5. With the rear subframe still out, complete trailing arm swap, halfshaft kit install, VAC diff cover swap, Garagistic diff brace, and Garagistic rear lower camber arms per 03-suspension before reassembly. Do not close up the rear until all of those tasks are confirmed complete.
 
 6. Reassemble rear end: reinstall subframe, fuel tank, exhaust, driveshaft.
 

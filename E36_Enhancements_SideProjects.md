@@ -2,7 +2,7 @@
 
 > **Purpose:** Cosmetic, comfort, and non-critical performance upgrades. None of these are required to make the car run — they're considered after the swap work is complete or in parallel as budget allows. Add, remove, or reprioritize freely.
 >
-> **System Tags:** `[EXTERIOR]` `[WHEELS]` `[DRIVETRAIN]` `[EXHAUST]` `[SUSPENSION]` `[TRACK]` `[BRAKES]` `[PLUMBING]` `[INTERIOR]` `[LIGHTING]` `[PROTECTION]` `[ELECTRICAL]`
+> **System Tags:** `[EXTERIOR]` `[WHEELS]` `[DRIVETRAIN]` `[EXHAUST]` `[SUSPENSION]` `[WEIGHT]` `[TRACK]` `[BRAKES]` `[PLUMBING]` `[INTERIOR]` `[LIGHTING]` `[PROTECTION]` `[ELECTRICAL]`
 
 ---
 
@@ -264,9 +264,15 @@ The period ACS part — center blade + two end sections, flush-mount slab profil
 
 ## Drivetrain — Differential Upgrade  [DRIVETRAIN]
 
-> **Background:** Stock US E36 uses a **188mm ring gear** housing. Known weaknesses: cast aluminum diff cover ears crack under hard launches/track use; single front mount bolt is a documented failure point at high power. The comment about "weak housings and limited ratios" is accurate — the 188mm is fine at stock power but marginal for 300+ whp sustained track use. A 350z diff swap onto the E36 has **no documented adapter kit** — that's Nissan S-chassis territory (S13/S14). The proven E36 path is the **210mm big case swap** from the E32 750i or E34 M5.
+> **Background:** Stock US E36 uses a **188mm ring gear** housing. The mount side fails in two documented ways: the single M12 front mount bolt bends or shears, and the cast aluminum cover ears crack, often once the front bolt has been upgraded ([KAZZ Engineering](https://kazzengineering.com.au/product/e36-differential-brace-kit/), [Garagistic](https://garagistic.zendesk.com/hc/en-us/articles/45077976264087-Heavy-Duty-Differential-Brace-Installation), [Turner Motorsport](https://www.turnermotorsport.com/BMW-E36-Parts/c-37-bmw-differential-and-gearing-upgrades): cast aluminum is porous and the ears "cannot withstand the intense shocks typical in motorsport"). Aftermarket fixes exist for the 188mm case: [Garagistic billet brace](https://www.garagistic.com/products/e36-billet-differential-mount), [RacingDiffs steel brace](https://racingdiffs.com/products/bmw-e36-diff-brace-reinforcement-plate) (vendor states "proven on drift, time-attack and turbo builds up to 1000 Nm"), [BTKUSA billet brace](https://www.kiesmotorsports.com/products/btkusa-e36-diff-brace) (also repairs housings with broken ears), [Turner billet cover](https://www.turnermotorsport.com/p-30497159-e36-reinforced-billet-differential-cover-kit/), and the [Active Autowerke DSB](https://store.activeautowerke.com/products/active-autowerke-bmw-differential-support-bracket-dsb-e36) ($429). A 350z diff swap onto the E36 has **no documented adapter kit** — that's Nissan S-chassis territory (S13/S14). The 210mm big case is the larger-housing alternative, via the **RallyRoad kit** with an E32 750i or E34 M5 diff.
+>
+> **210mm and mount failures:** no source found shows the 210mm swap prevents mount failures. A Driftworks forum poster reports a friend with an Evo (210mm) rear end "still has broken the rear carrier" ([Driftworks](https://www.driftworks.com/forum/threads/my-e36-1jz.93637/page-6), anecdote). The E32 large-case diff has its own front carrier on one long bolt through a rubber bushing, and a broken E32 carrier is documented ([ShiftBMW](https://www.shiftbmw.com/model/e32/e32-difffinal-drive-carrier-repair/)). Some high-power builds chose 210mm anyway, for example the [LowBoostFilms turbo LS E36](https://www.diyauto.com/manufacturers/bmw/generations/3-series-2/diys/turbo-ls-e36-rear-end-upgrade-210mm-lsd-and-subframe-reinforcement-e36-turbo-ls-swap-ep-25) (video description only).
+>
+> **Mount loads go into the subframe:** a braced or solid-mounted diff pushes torque into the rear subframe. [Projects of Dan](https://projectsofdan.com/?p=346) describes a cracked E36 subframe where solid aluminum diff mounts were paired with original rubber subframe mounts. The Phase 1 plan already includes the BimmerWorld rear subframe reinforcement and Revshift poly bushings, which this depends on.
 
-### Option A — 210mm Big Case Swap (Recommended)
+> **Compatibility with the Garagistic differential brace:** the brace (Phase 1 plan, 188mm) and the stock Euro 328i / Euro M3 S50 188mm diffs, VAC cover and Born2Drift halfshafts all stack together. Option A does not: RallyRoad's kit "requires removal of stock front mount and welding of new bracket to subframe" ([RallyRoad product data](https://rallyroad.net/products/e36bullet-proofdifferentialconversion)), which removes the mount the brace works on, and Born2Drift lists fitment for "All E36 models with 188 differential". Option B's Active Autowerke DSB does the same job as the brace, so run one or the other.
+
+### Option A — 210mm Big Case Swap (Alternative)
 
 | Item | Detail | Cost | Source |
 | :---- | :---- | :---- | :---- |
@@ -282,14 +288,22 @@ The period ACS part — center blade + two end sections, flush-mount slab profil
 
 > ⚠️ **Subframe note:** The RallyRoad bracket requires removing the stock front diff mount and welding the new bracket to the subframe. Do this while the subframe is already out during Phase 1 chassis work — zero additional teardown cost.
 
-### Option B — Reinforced 188mm Cover (Budget / Low Power)
+### Option B — Reinforced 188mm (Phase 1 Plan)
 
 | Item | Detail | Cost | Source |
 | :---- | :---- | :---- | :---- |
-| **Turner Motorsport Billet 188mm Diff Cover** | Billet 6061 cover with reinforced ears, external fins, -6AN cooler ports, 1/8 NPT temp sensor bung. Keeps stock housing, eliminates cracked cover ears. | **~$350–400** | [turnermotorsport.com](https://www.turnermotorsport.com/p-30497159-e36-reinforced-billet-differential-cover-kit/) |
-| **Active Autowerke Diff Support Bracket (DSB)** | Addresses the single front bolt failure point — adds secondary support bracket, bolt-on, no welding. Tested to 500+ HP. | **~$80–120** | [precision-sport.com](https://precision-sport.com/products/active-autowerke-bmw-differential-support-bracket-dsb-e36) |
+| **Turner Motorsport Billet 188mm Diff Cover** | Billet 6061 cover with reinforced ears, external fins, -6AN cooler ports, 1/8 NPT temp sensor bung. Keeps stock housing, replaces the cast cover and its ears. | **$1,110.64 sale** ($1,144.99 list) | [turnermotorsport.com](https://www.turnermotorsport.com/p-30497159-e36-reinforced-billet-differential-cover-kit/) |
+| **Cover ear brace — RacingDiffs** | 3 mm laser-cut zinc-plated steel plate tying both cover ears into the subframe; fits stock 188mm cover. Vendor states "proven on drift, time-attack and turbo builds up to 1000 Nm" | **EUR 80** | [racingdiffs.com](https://racingdiffs.com/products/bmw-e36-diff-brace-reinforcement-plate) |
+| **Cover ear brace — KAZZ Engineering** | 5 mm steel plate, medium case (188mm) option; KAZZ advises it for anyone running stiffer diff bushings | **$150** (currency not stated; Australian vendor) | [kazzengineering.com.au](https://kazzengineering.com.au/product/e36-rear-differential-brace-plate/) |
+| **Cover ear brace — BTKUSA billet** | 6061-T6 billet with 17-4 stainless inserts and 90A poly bushings; designed to repair housings with broken ears. **Not a direct bolt-on: BTKUSA states modification of the differential housing is required** | **$382.49** ([BTKUSA](https://builttokillusa.com/products/btkusa-e36-diff-brace)) / $449.99 ([Kies Motorsports](https://www.kiesmotorsports.com/products/btkusa-e36-diff-brace)) | Two listings, two prices |
+| **Cover ear brace — Battle Tested** | 1/4 in CNC steel; requires trimming the stock cover with a sanding disc; solid-mounts the diff | Not checked | [battletestedmotorsports.com](https://battletestedmotorsports.com/products/e36-diff-brace) |
+| **Active Autowerke Diff Support Bracket (DSB)** | Addresses the single front bolt failure point — stainless support bracket with a new diff bolt, bolt-on, no welding. | **$429** | [store.activeautowerke.com](https://store.activeautowerke.com/products/active-autowerke-bmw-differential-support-bracket-dsb-e36) |
 
-> **Verdict for this build:** With the 8HP70 delivering significant torque multiplication, **Option A (210mm swap) is the correct long-term choice.** Do it during Phase 1 subframe work. Option B is a short-term measure only if budget is constrained at that stage.
+> **Billet cover versus cover brace:** the ears are part of the cover, so a billet cover replaces them with machined 6061 ears (Turner states its ears are "unified with the one-piece billet cover"; VAC's page claims strength and cooling features but does not mention ears). A brace leaves the cast ear in place and ties it into the subframe so a cracked ear still holds. Neither has independent test data; both strength claims are vendor statements. The billet cover also adds cooling, a temp sensor port and oil capacity, which a brace does not. No source says whether a brace fits over a billet cover; the braces above are written for the stock cast cover, and Battle Tested's requires trimming it. Ask the brace vendor before combining them. **Documented combinations:** searches found none for a rear cover brace with the Garagistic front brace, with a billet cover, or with Revshift bushings. The closest is [KAZZ's kit](https://kazzengineering.com.au/product/e36-differential-brace-kit/), which bundles a rear cover brace plate with an M14 front bolt and Delrin bushings. Garagistic's front brace lists compatibility with "any OEM or aftermarket differential bushing" and M12 or M14 bolts, and says nothing about a rear brace. Xcessive/DriftHQ's cover brace notes an extra 20 mm of height that some rear sway bars may not clear ([DriftHQ](https://drifthq.com/products/e36-differential-reinforcement)). A RacingDiffs cover brace is in the Phase 1 CSV as pending vendor confirmation, not in the main plan. Braces and solid-style mounts also push more load into the subframe; see the subframe note above.
+
+> **Build plan uses the 188mm path.** The Phase 1 plan keeps the 188mm diff (Born2Drift halfshafts, VAC cover) and fixes the front bolt with the [Garagistic Heavy Duty Billet Differential Brace](https://www.garagistic.com/products/e36-billet-differential-mount) ($217.50 with M14 bolt) instead of the Active Autowerke DSB. The brace is 188mm-only and does not combine with Option A's RallyRoad conversion bracket.
+
+> **Verdict for this build:** The Phase 1 188mm path (Garagistic brace with M14 bolt, VAC billet cover, Revshift diff bushings, BimmerWorld subframe reinforcement, Born2Drift halfshafts) addresses both documented mount failure modes without welding the subframe. Option A trades that for a welded bracket, custom axles, and no evidence that it prevents mount failures; take it only if you want the larger ring gear for its own sake.
 
 ---
 
@@ -320,8 +334,38 @@ The period ACS part — center blade + two end sections, flush-mount slab profil
 | **Coilovers (Premium)** | **Öhlins Road & Track** | ~$2,500–3,000 | [ohlins.com](https://www.ohlins.com) |
 | **Camber Plates** | **Ground Control E36 camber plates** | ~$200–350/pair | [Ground Control](https://www.ground-control-store.com) — required for aggressive negative camber with widebody fitment |
 | **Rear Subframe Bushings** | **Solid / poly** | ~$50–100 | Essential before any suspension tune — OEM rubber deflects under torque |
+| **Rear Lower Camber Arms** | **Garagistic Adjustable Rear Lower Camber Arms `33326770813`** | **$331.50/pair** | [garagistic.com](https://www.garagistic.com/products/e36-e46-garagistic-adjustable-rear-camber-arms-33326770813) — billet body, spherical bearings, keep OEM eccentric hardware. Install in the Phase 1 subframe-out window |
 | **Z3 Steering Rack** *(low priority — see note)* | **BMW Z3 rack (direct E36 bolt-in)** | ~$150–250 used | 2.75 turns LTL vs ~3.5 turns OEM E36. Direct bolt-in to E36 subframe. **Do not combine with the SLR Mini Kit if targeting ~900° LTL:** OEM rack + SLR ~28–30% quickening = ~2.45–2.52 turns / ~880–907° — on target. Z3 rack + SLR = ~1.93–1.98 turns / ~695–713° — too aggressive for street. Z3 rack is only viable as a standalone upgrade on an unmodified rack with no angle kit. Cap hydraulic lines if also running EPS (Phase 3b). Source from Z3 donor or eBay. |
 | **Alignment** | **Corner balance + 4-wheel alignment at coilover install** | ~$150–300 shop rate | Set camber to -2.0° to -3.0° front / -1.5° to -2.5° rear for track use with widebody |
+
+---
+
+## Weight Reduction  [WEIGHT]
+
+> **Source:** [@max_th36 "Random weight savings on E36" carousel](https://www.instagram.com/p/DgPnIs2Dp_K/) (Nürburgring E36 touring-car build; 1142 kg for the 2026 season at 50% fuel with driver seat only; goal is another ~60 kg this winter). Savings below are his reported figures unless a vendor source is given. This car is an RHD convertible that keeps cabin heat and A/C, so several of his items do not apply.
+
+### Applicable items
+
+| Item | Reported saving | Cost | Link / notes |
+| :---- | :---- | :---- | :---- |
+| **Lightweight bumper supports (replace OEM bumper shocks)** | mt-fabrication front L 1144 g to 265 g, front R 1412 g to 291 g, rear L 1431 g to 271 g, rear R 1336 g to 245 g: **-4,251 g** | mt-fabrication EUR 315 + shipping (front and rear set); **Elian Motorsport** Full Kit $539.95, Front Kit $299.95, Rear Kit $248.95 (all but the Rear Kit out of stock at last check; full kit saves about 10 lb, bolt-in with no drilling, FIA/NASA/SCCA tow straps, fits sedan, coupe, convertible and compact); Wehran EUR 199.90 (about 5.55 kg) | [mt-fabrication.de](https://www.mt-fabrication.de/fahrzeugtechnik/e36-fahrwerk/) (fits Cabrio) · [Elian](https://elianmotorsport.com/products/bmw-e36-aluminum-bumper-supports-tow-hooks) · [Wehran](https://wehranmotorsport.com/en/products/lightweight-bumper-brackets-for-bmw-e36) · [Garagistic](https://www.garagistic.com/products/lightweight-e36-bumper-brackets) ($96.90, out of stock). Wehran states motorsport use only. **Decision: keep the factory rear shocks for the Alex Gold rear jack point, which attaches there; only the front supports are candidates (front share of the post's saving: 1144 g to 265 g and 1412 g to 291 g, about 2.0 kg).** Check the front quick-release brackets against the replacement supports before ordering. Not in the CSV until a front-only source is in stock. |
+| **Carbon hood (decided: carbon, vented CSL/GTR style)** | Edenhofer carbon hood: **-12.5 kg** (post does not say which variant) | Vented GTR style [EM10088](https://edenhofer-motorsport.de/en/Carbon-GTR-Style-Motorhaube-passend-fuer-BMW-E36-Coupe-Limousine-Compact-Touring-M3/EM10088): EUR 1,899, listed 5.5 kg, with stock mounting points. Non-vented Coupe and Cabrio [EM10102.5](https://edenhofer-motorsport.de/en/Carbon-Motorhaube-passend-fuer-BMW-E36-Coupe-Cabrio-auch-M3/EM10102.5): EUR 1,449, listed 6 kg. Dry carbon CSL style from [CVRBONIZED](https://cvrbonized.com/products/dry-carbon-fiber-csl-style-hood): $2,250 (E36 fitment not stated on the page). | **One row in the Phase 1 CSV.** EM10088's title lists Coupe, saloon, Compact, Touring and M3 but not Cabrio. BimmerFest posters state the coupe and convertible share the same hood and the sedan hood is different ([BimmerFest](https://www.bimmerfest.com/threads/do-e36-sedan-hoods-fit-the-coupes.717020/)), so a coupe-fitment hood should fit, but confirm with Edenhofer before ordering. The saloon part EM10087.1 is listed at 2.7 kg versus the cabrio part's 6 kg, so the saving may be lower than 12.5 kg; weigh the OEM hood first. Check hood clearance for the 07K plenum and ITB bank. |
+| **LiFePO4 battery** | **-12 to -20 kg** depending on OEM battery, about EUR 80 (post) | Already planned: Antigravity ATX20-HD (~$300) or Braille B2317 (~$200) | See Trunk Battery section below. The post's "power cable to the rear ~2.5 kg" saving does not apply because this car's battery is already in the boot. Battery mount shown: @mt_fabrication_. |
+| **E46 upper rear control arms** | 2x E46 upper rear arm: **-1.6 kg** (post) | Used E46 part | Unverified for this build. Aftermarket adjustable uppers such as the [VAC kit](https://store.vacmotorsports.com/vac-motorsports-adjustable-rear-upper-control-arm-kit-bmw-e36e46-p4677.aspx) ($319.95) are "not compatible with OEM-style rear suspension" (true coilover with sway bar delete only). Confirm which rear coilover layout is used before choosing. |
+| **Lightweight lower camber arms** | 24/7 Performance camber arms: **-0.6 kg** (post) | Garagistic RLCA already planned ($331.50/pair) | Garagistic does not publish a weight for PN 33326770813; weigh the OEM and new arms at install. |
+| **Cut and drill brackets** | Example brackets 525 g to 373 g and 279 g to 103 g: **about -150 to -175 g each** | Free | Low value per part; do while parts are already off the car. |
+| **Upper cooling duct to flat carbon plate** | 579 g to 118 g: **-461 g** | Custom | Revisit once the CSF radiator and FMIC layout is fixed. |
+
+### Not applicable or conflicting with existing plan
+
+| Item | Reported saving | Why it is not in the plan |
+| :---- | :---- | :---- |
+| Sunroof panel swap | OE 6.24 kg to GFK 1.05 kg (about 16 kg with mechanism) | Convertible has no sunroof |
+| Three rear Makrolon windows | -7.3 kg | Convertible has no sedan or coupe rear side glass |
+| Heater core delete with aluminum plate and small fan | -5 kg | Plan retains cabin heat intentionally (see 33-coolant-turbo.md) and keeps A/C (37-ac.md) |
+| Passenger seat rail delete | -2.54 kg ("better to delete the whole seat") | Plan buys a matching passenger Sabelt GT3 (Phase 1 CSV); decision needed |
+| BMW OE GT splitter to Rieger GT lip | -7 kg | No OE GT splitter on this car; plan uses the Fitmentlab P3 lip |
+| 168mm diff and axles from a 4-cylinder | Reader comment on the post claims -21 kg diff plus -20 kg rotating mass, and says it "doesn't last that long" | Not suitable behind an 8HP at the target power; Born2Drift kit is 188mm only |
 
 ---
 
