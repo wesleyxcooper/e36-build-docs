@@ -169,6 +169,18 @@ The period ACS part — center blade + two end sections, flush-mount slab profil
 | **Replica — Mway Workshop (Poland)** | [AC Schnitzer 3-piece replica](https://mway-workshop.eu/product/bmw-e36/spoilers-bmw-e36/bmw-e36-compact-spoiler-acs/) — **€198, fiberglass, black gelcoat**. Listed for the Compact; coupe/cabrio decklid fitment would need a body shop — worth emailing mway.workshop@gmail.com about a coupe variant. |
 | Genuine used | Surfaces sporadically — e.g. [ebay.co.uk 275707630549](https://www.ebay.co.uk/itm/275707630549) had a genuine convertible 51713638 at £259 (sanded to primer). NOS sedan 3-piece was seen on ebay.de at €761. |
 
+### Hardtop Roof Wing  [EXTERIOR]
+
+Mounts on the hardtop's roof above the rear glass. It is separate from the trunk spoiler options above and can be run in addition to any of them. Made specifically for the E36 cabrio hardtop by KZ klee ("Japanese inspired fiberglass parts", Cayuga, Ontario).
+
+| Item | Detail |
+| :---- | :---- |
+| Vendor | [KZ klee on Instagram](https://www.instagram.com/kzklee/) (e36vert story highlight: "Finally — our E36 Cabrio Hardtop Roof Wing is READY to go to the first cars") · [Facebook page](https://www.facebook.com/KZkleeWorld/) |
+| Announcement | Facebook post dated 08/10/2026: "Roof wing for E36 cabrio hardtop… completely transforms the rear end" — [mirror](https://www.autos1000.com/CA/Cayuga/110133397245440/KZ-klee) |
+| Material | Fiberglass (vendor tagline) |
+| Reference build | Red E36 convertible with hardtop, owner Richard Kilpatrick, who confirmed "kzklee" as the spoiler source in the [e36drift Facebook group post](https://www.facebook.com/groups/e36drift/permalink/3088202274851915/) |
+| Price / shipping | Not published — message the shop on Facebook or Instagram |
+
 ---
 
 ## Wheels & Tires  [WHEELS]
