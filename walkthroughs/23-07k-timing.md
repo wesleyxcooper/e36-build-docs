@@ -53,18 +53,19 @@ The TTRS/CEPA intake cam includes a cam phaser (VVT actuator). Euromotive instal
 
 ### 3 — Cam sensor: 07K Hall vs M52 VANOS connector — they are NOT interchangeable
 
-The 07K cam sensor is a **VW Hall-effect type with +5V supply**, using the VW 3-pin oval sensor housing (same body as the VW crank sensor, but **different pinout**). This is a completely different connector family and signal type from the M52 VANOS cam sensor.
+The 07K cam sensor is a **VW Hall-effect type with +5V supply**, using the VW 3-pin oval sensor housing (same body and same pin order as the VW crank sensor). This is a completely different connector family and signal type from the M52 VANOS cam sensor.
 
 **07K cam sensor pinout (Hall, +5V):**
 - Pin 1: +5V supply (shared sensor rail)
-- Pin 2: Sensor GND
-- Pin 3: Signal → MaxxECU HOME input
+- Pin 2: Signal → MaxxECU HOME input
+- Pin 3: Sensor GND
+- Source: [the07k.wiki](https://the07k.wiki/wiki/Standalone_Management) (pins numbered on the rear of the sensor plug); meter the plug before crimping.
 
 **M52 cam sensor:** Different OEM BMW connector; different pinout. The MaxxECU M50 terminated harness ships with an M50/VANOS connector. At Phase 3b, that connector is **discarded** and a new VW-type pigtail is crimped for the 07K cam sensor.
 
 **ME7.1.1 harness reference:** Cam Hall sensor at **pin 86** in the OEM ME7.1.1 engine connector.
 
-> ⚠️ **Pitfall:** The 07K crank sensor (`3B0973703G` housing) and cam sensor use the **same 3-pin oval housing body but opposite pinouts** — crank is passive VR (Signal+/Signal−/Shield); cam is active Hall (+5V/GND/Signal). Label pigtails clearly at crimp time. Swapped pigtails produce a no-start with no obvious failure indicator. MTune trigger type for crank: VR input, N-1 / 60-2 pattern. Cam: Hall / HOME input, +5V supply type.
+> ⚠️ **Pitfall:** The 07K crank sensor (`3B0973703G` housing) and cam sensor use the **same 3-pin oval housing body and the same pin order** — both are active Hall sensors (+5V/Signal/Sensor GND). Label pigtails clearly at crimp time. Swapped pigtails produce a no-start with no obvious failure indicator. MTune trigger type for crank: Digital (Hall, opto) input, N-1 / 60-2 pattern. Cam: Hall / HOME input, +5V supply type.
 
 ### 4 — BBG billet upper timing cover (owner install — after longblock delivery)
 
@@ -80,6 +81,6 @@ The BBG billet upper timing cover arrives with the valve cover + coolant flange 
 
 - [How to Time a VW 07K — YouTube](https://www.youtube.com/watch?v=wdONdrRi9WU&t=203s)
 - [ME7.1.1 pinout — Google Drive PDF](https://drive.google.com/file/d/15RPWyYPLHGEMMQZIlUgpoo77T-CxjyMP/) (cam Hall at pin 86; VVT solenoid at pin 115)
-- [`maxxecu-07k.wv`](../../e36-wiring/harnesses/maxxecu-07k.wv) — cam Hall sensor connector notes; crank VR connector notes; GPO allocation
+- [`maxxecu-07k.wv`](../../e36-wiring/harnesses/maxxecu-07k.wv) — cam Hall sensor connector notes; crank Hall connector notes; GPO allocation
 - [E36 DIY Build Checklist — Phase 2b Timing](../E36_DIY_Build_Checklist.md)
 - [E36 9000 RPM Project Plan — Phase 2b Head & Valvetrain](../E36_9000RPM_Project_Plan_Verified.md)

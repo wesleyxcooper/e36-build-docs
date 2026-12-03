@@ -24,7 +24,7 @@ Buy connector **housings and individual terminals only** — do not buy pre-made
 | 2 housings + 4 contacts + seals | 2-pin flat knock sensor connectors | **Flat-blade contacts** (NOT Bosch JMT 1.5mm round pin — JMT contacts will not seat in `1J0973712` cavities) | OE# `1J0973712`; ECS Tuning; FCP Euro — **not the same body as CLT/IAT**. De-pin donor connectors with Lisle 57750 if reusing. |
 | 1 kit | Maven HD30 Dual 16+16 firewall bulkhead (all sides + contacts + template) | Deutsch HD30 shell-24 size-16 solid barrel | Full kit purchased under `wiring-bom.md` System 8 for Phase 3b install; engine-side plugs (2× 16-way jam-nut) are what this Phase 2b harness build terminates into. [mavenspeed.com — Dual Connector Bulkhead](https://mavenspeed.com/collections/b2t-engineering/products/dual-connector-bulkhead) — $274 |
 
-> ⚠️ **CRITICAL — `3B0973703G` connector body warning:** The VW 07K cam sensor and crank sensor use the **same `3B0973703G` housing** but with **opposite pinouts**. Both are **Hall effect sensors** (crank: OE# 07K906433B confirmed Hall — Valeo PN 366675 datasheet, the07k.wiki). Crank = +5V/Signal/SensorGND. Cam = +5V/SensorGND/Signal. **Label pigtails clearly at crimp time with CAM and CRANK.** A swapped pigtail produces a no-start with no obvious failure indicator. Source: `maxxecu-07k.wv` CRANK_HALL notes.
+> ⚠️ **CRITICAL — `3B0973703G` connector body warning:** The VW 07K cam sensor and crank sensor use the **same `3B0973703G` housing** with the **same pin order**. Both are **Hall effect sensors** (crank: OE# 07K906433B confirmed Hall — Valeo PN 366675 datasheet, the07k.wiki). Crank and cam = +5V/Signal/SensorGND on pins 1/2/3 (the07k.wiki; meter both plugs before crimping). **Label pigtails clearly at crimp time with CAM and CRANK.** A swapped pigtail produces a no-start with no obvious failure indicator. Source: `maxxecu-07k.wv` CRANK_HALL notes.
 
 > ⚠️ **Knock sensor connectors are NOT the same body as the 2-pin NTC.** `1J0973712` (knock) and `1J0973702` (NTC) look similar — do not substitute. Buy both types separately.
 
@@ -79,7 +79,7 @@ The following OEM ME7.1.1 circuits are eliminated and should not be brought thro
 
 ### Crank and cam triggers
 
-> **Crimp tool: Engineer PA-09** — `3B0973703G` housing uses JMT 1.5mm contacts. ⚠️ Label pigtails CAM and CRANK before snapping body on — identical housing, opposite pinouts.
+> **Crimp tool: Engineer PA-09** — `3B0973703G` housing uses JMT 1.5mm contacts. ⚠️ Label pigtails CAM and CRANK before snapping body on — identical housing and pin order, different ECU pins.
 
 | Signal | ME7.1.1 Connector Pin | MaxxECU | Notes |
 | --- | --- | --- | --- |
@@ -206,7 +206,7 @@ The Maven HD30 Dual 16+16 bulkhead (installed at Phase 3b per `34-ecu-harness-fi
 
 All sensor connector housings and terminals (EV14 injector, 4B0973724 COP coil, 3B0973703G 3-pin sensor, 1J0973702 2-pin NTC, 1J0973712 knock) must be on-hand before harness build starts. See Parts table above. You cannot complete the harness without them — each sub-loom wire is direct-terminated at the sensor end with a crimped terminal inserted into the connector housing.
 
-> ⚠️ **CRITICAL — `3B0973703G` cam/crank labeling:** Both sensors use the identical housing with opposite pinouts. Label pigtails `CAM` and `CRANK` on the wire before snapping the connector body on. Swapping them = no-start with no obvious indicator.
+> ⚠️ **CRITICAL — `3B0973703G` cam/crank labeling:** Both sensors use the identical housing and pin order but go to different ECU pins. Label pigtails `CAM` and `CRANK` on the wire before snapping the connector body on. Swapping them = no-start with no obvious indicator.
 
 #### A2 — Dry-route the engine and measure wire lengths
 

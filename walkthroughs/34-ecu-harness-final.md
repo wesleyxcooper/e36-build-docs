@@ -163,7 +163,7 @@ See `harnesses/8hp-can.wv` for the full 8HP power sequencing and CAN signal map.
 7. Insert the 07K engine-side mating plug (built in Phase 2b) into the bulkhead receptacle. Single-connector swap — cabin side is unchanged.
 
 8. Connect the 07K engine harness sensor ends:
-   - **CRANK_HALL** → crank sensor (60-2, cylinder 5 end — timing chain compartment cover). OE# `07K906433B` (Hall effect — confirmed). Connector body `3B0973703G`. **Label crank vs cam pigtails clearly at crimp time — same housing, different pinouts.** Crank: +5V/Signal/SensorGND (Hall). Cam: +5V/SensorGND/Signal (Hall). MTune trigger type: "Digital (Hall, opto)" — NOT VR sensor. Direct-terminate at engine-bay MaxxECU CMC: signal → H3 (pin 31, TRIGGER); +5V → G1 (pin 25); SGND → H1 (pin 29).
+   - **CRANK_HALL** → crank sensor (60-2, cylinder 5 end — timing chain compartment cover). OE# `07K906433B` (Hall effect — confirmed). Connector body `3B0973703G`. **Label crank vs cam pigtails clearly at crimp time — same housing, same pin order, different ECU pins.** Crank and cam: +5V/Signal/SensorGND (Hall) per [the07k.wiki](https://the07k.wiki/wiki/Standalone_Management); meter both sensor plugs before crimping. MTune trigger type: "Digital (Hall, opto)" — NOT VR sensor. Direct-terminate at engine-bay MaxxECU CMC: signal → H3 (pin 31, TRIGGER); +5V → G1 (pin 25); SGND → H1 (pin 29).
    - **CAM_HALL** → cam Hall sensor (intake side, top of head). +5V supply type (not +12V).
    - **CLT** → coolant temp sensor (cylinder 1 side, exhaust face — in E36: front of engine, exhaust/driver side). **Heat sleeve:** DEI Fire Sleeve 3/8" ID (or silicone-over-fiberglass ≥500°F) for the first 150 mm from the sensor body — pigtail runs adjacent to exhaust manifold.
    - **IAT** → intake air temp (in charge pipe downstream of FMIC)
@@ -171,6 +171,8 @@ See `harnesses/8hp-can.wv` for the full 8HP power sequencing and CAN signal map.
    - **DBW_TB** → 07K throttle body 6-pin (Motor+, Motor-, TPS1, TPS2, +5V, GND)
    - **KNOCK_1** / **KNOCK_2** → flat knock sensors, exhaust side lower block. GND via M8 mounting bolt — no separate GND wire. **Routing:** run pigtails down the block face, away from exhaust manifold, then bundle into KNOCK sub-loom across the bottom of the engine. **Heat sleeve:** if any section runs within 100 mm of exhaust manifold, wrap with DEI Reflect-A-Gold (p/n 010394, 1-1/2"×15' roll, $42.99 — [designengineering.com](https://www.designengineering.com/reflect-a-gold-heat-reflective-tape-1-5-x-15/)) over the Techflex sleeve. Reflect-A-Gold = metalized polyimide glass cloth, 800°F continuous.
    - **IGN_1–5** → VAG 4-pin COP connectors (07K firing order: 1-2-4-5-3)
+     - ⚠️ **Confirm coil drive compatibility before first start:** the 07K wiki reports MegaSquirt cannot drive VW/Audi COP coils directly (~440 Ω trigger load overloads its output driver; [the07k.wiki](https://the07k.wiki/wiki/Standalone_Management)). MaxxECU behavior with these coils is not confirmed — email support@maxxecu.com with the coil part number and check the dwell setting against the coil before cranking.
+   - **Crank / cam signal routing:** keep both Hall signal runs shielded and away from the starter, coil primaries and other high-current wires (the07k.wiki recommends shielding both sensors). Shield drains per `maxxecu-07k.wv` (`W_CRANK`, `W_CAM`).
    - **INJ_1–5** → ID1050x EV14 connectors (firing order: 1-2-4-5-3, cylinder 1 at timing chain end)
    - **BOOST_SOL** → Superseal 2-pin on boost solenoid (GPO 1, now physically connected)
    - **FLEX_FUEL** → carry-forward, already inline on fuel feed
@@ -178,7 +180,7 @@ See `harnesses/8hp-can.wv` for the full 8HP power sequencing and CAN signal map.
    - **WIDEBAND** → LSU 4.9 in manifold/downpipe bung. **Heat sleeve:** DEI Fire Sleeve 3/8" ID (p/n 010470, $26.99 — [designengineering.com](https://www.designengineering.com/fire-sleeve-tape-kit-0-375-id-x-36/)) for first 300 mm from sensor body — bung is on the exhaust manifold. Note: DEI makes no 1/2" ID size; 3/8" (10 mm ID) fits the LSU 4.9 cable OD. Transition to Techflex F6 after clearing the manifold/turbo heat zone. Route clear of turbine housing and wastegate (≥100 mm). Tie-strap to block or manifold stud boss to prevent contact under vibration.
    - **VVT solenoid** → 07K intake cam VVT actuator (ME7.1.1 pin 115) via GPO 3 direct-terminate at CMC D4 (pin 16) — see MTune section below. Confirm connector body at engine before ordering pigtail.
 
-   > ⚠️ **Pitfall (crank vs cam):** OE# `3B0973703G` is the same connector body for both crank and cam sensors but with **opposite pinouts**. Both are Hall effect sensors. Crank: +5V/Signal/SensorGND. Cam: +5V/SensorGND/Signal. Swapped pigtails produce no-start with no obvious failure mode. Label pigtails at crimp time. Source: `harnesses/maxxecu-07k.wv` CRANK_HALL notes.
+   > ⚠️ **Pitfall (crank vs cam):** OE# `3B0973703G` is the same connector body for both crank and cam sensors but with the **same pin order**. Both are Hall effect sensors: +5V/Signal/SensorGND on pins 1/2/3 ([the07k.wiki](https://the07k.wiki/wiki/Standalone_Management)). Swapped pigtails produce no-start with no obvious failure mode. Label pigtails at crimp time. Source: `harnesses/maxxecu-07k.wv` CRANK_HALL notes.
 
 9. Wire E46 accelerator pedal (APS) — **crosses firewall via Maven HD30 Connector B (safety-critical)**. Run 6-wire shielded cable from pedal (footwell) to **Maven Connector B cabin face pins 1–6**, then engine-side of Connector B → engine-bay MaxxECU C2: APS1 signal → C2 E4 (AIN 6), APS2 signal → C2 F1 (AIN 7). VCC1/VCC2 → CMC G1 (+5V rail, pin 25). GND1/GND2 → CMC H1 (sensor GND, pin 29). Connector B is designated safety-critical (isolated from Connector A cabin electronics) so any APS fault triggers e-throttle shutdown. See `harnesses/epedal-bmw-e46.wv` and `docs/dbw-pinouts.md` § Firewall Crossing Allocation.
 
@@ -194,11 +196,11 @@ See `harnesses/8hp-can.wv` for the full 8HP power sequencing and CAN signal map.
 ### MTune — Trigger Setup
 
 12. **Trigger setup (critical — verify before first crank):**
-   - Crank → VR input, **N-1 / 60-2 pattern** (same trigger type as M52 — "VR" label is correct; 60-2 wheel)
+   - Crank → **Digital (Hall, opto) input**, **N-1 / 60-2 pattern** (60-2 wheel; the 07K crank is Hall, not VR like the M52)
    - Cam → **Hall / HOME input**, +5V supply type (not +12V)
    - Both sensors use the same `3B0973703G` connector body — confirm correct pigtail with a multimeter on the engine before plugging into MaxxECU
    - Crank angle offset: **must be calibrated** before the first start. This is a software setting (Trigger Setup → Crank angle offset); incorrect offset = no-start or very rough running. Procedure: crank with timing light on #1 coil wire against a timing tape or degree wheel on the crank pulley — adjust offset until timing light reads 0° when MaxxECU thinks it's firing at 0°.
-   > ⚠️ **Pitfall:** MTune trigger setup — verify before first crank. Crank = VR input (passive differential, no supply), N-1 / 60-2 pattern → H3/H2. Cam = Hall / HOME input (+5V supply type, not +12V) → H4. Both sensors use the same 3B0973703G connector body but opposite pinouts: crank pin 1 = VR+, pin 2 = VR−; cam pin 1 = +5V, pin 2 = GND, pin 3 = signal. A swapped sensor connector will produce no-start with no obvious failure mode. Sources: `E36_DIY_Build_Checklist.md` Phase 3b ECU & Engine Harness; `maxxecu-07k.wv` CRANK_VR and CAM_HALL connectors; MaxxECU REV9+ wiring diagram PDF (`e36-wiring/docs/vendor/maxxecu/MaxxECU_RACE_REV9plus_Wiring.pdf`) — Connector 1 page: "Crank sensor TRIGGER (black) → H3, VR GND → H2; Opto/hall (digital) → H4 HOME/CAM; Wiring alternative for crank/home signal: shield → E3 SHIELD GND."
+   > ⚠️ **Pitfall:** MTune trigger setup — verify before first crank. Crank = Digital (Hall, opto) input (+5V supply, active signal, no VR−), N-1 / 60-2 pattern → H3. Cam = Hall / HOME input (+5V supply type, not +12V) → H4. Both sensors use the same 3B0973703G connector body and the same pin order: pin 1 = +5V, pin 2 = signal, pin 3 = sensor GND ([the07k.wiki](https://the07k.wiki/wiki/Standalone_Management)). A swapped sensor connector will produce no-start with no obvious failure mode. Sources: `E36_DIY_Build_Checklist.md` Phase 3b ECU & Engine Harness; `maxxecu-07k.wv` CRANK_HALL and CAM_HALL connectors; MaxxECU REV9+ wiring diagram PDF (`e36-wiring/docs/vendor/maxxecu/MaxxECU_RACE_REV9plus_Wiring.pdf`) — Connector 1 page: "Crank sensor TRIGGER (black) → H3, VR GND → H2; Opto/hall (digital) → H4 HOME/CAM; Wiring alternative for crank/home signal: shield → E3 SHIELD GND."
 
 ### MTune — GPO Reassignments (MTune Only — No Rewiring)
 
@@ -210,6 +212,7 @@ See `harnesses/8hp-can.wv` for the full 8HP power sequencing and CAN signal map.
    - MTune → Outputs → GPO 3 → Function: PWM solenoid output → assign to cam VVT control
    - In MTune cam timing map: configure closed-loop cam timing targets vs RPM/load. The VVT actuator is ME7.1.1 cam actuator pin 115 — driven by MaxxECU GPO 3 PWM
    - **Do not disable or leave this as VANOS.** The VANOS function (from M52) is replaced by the VVT function. Closed-loop cam timing is active across the RPM range on the TTRS/CEPA intake cam.
+   - **Flyback diode:** confirm the 1N4007 is installed at the VVT solenoid connector (cathode to +12V pin 1, anode to GPO 3 pin 2) before connecting; the 07K wiki also advises a diode on this solenoid ([the07k.wiki](https://the07k.wiki/wiki/Standalone_Management)). Spec: `maxxecu-07k.wv` `VVT_SOL`.
 
 15. **ETh motor — MaxxECU C2 H4/H2 (MOTOR 1+/MOTOR 1-):**
     - DBW throttle body motor is driven by the MaxxECU C2 dedicated H-bridge outputs, **not GPO 3 or GPO 4**

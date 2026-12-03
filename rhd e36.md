@@ -395,7 +395,7 @@ The 07K was designed for transverse FWD use. In a longitudinal BMW chassis its a
 | **ECU box** | MaxxECU | Same MaxxECU | Nothing |
 | **8HP trans wiring** | Connected | Still connected | Nothing |
 | **Engine harness** | MaxxECU M50 terminated harness ($978–$1,240) | Custom 07K harness (build offline) | Swap harness plugs at engine change |
-| **Crank sensor** | BMW 60-2 VR | VW 60-2 VR | Same signal type — different connector \+ re-trigger offset only |
+| **Crank sensor** | BMW 60-2 VR | VW 60-2 Hall | Same N-1 / 60-2 trigger pattern — different connector, VR input becomes Digital (Hall) input, re-trigger offset |
 | **Cam/home sensor** | BMW Hall effect | VW Hall effect | Different connector — adapter pigtail or new harness end |
 | **CLT sensor** | BMW NTC | VW NTC | Different connector \+ recalibrate sensor curve in MaxxTune |
 | **TPS** | BMW M52 TPS | VR6 throttle body TPS | Different connector — same 0–5V analog signal |
@@ -407,7 +407,7 @@ The 07K was designed for transverse FWD use. In a longitudinal BMW chassis its a
 
 **Build approach:** Construct the 07K engine harness offline while the M52 is running. Use the same MaxxECU CMC connector ends — VW sensor connectors on the engine side. At swap time: unplug M52 harness → plug in 07K harness → load 07K base map → dyno tune.
 
-**Trigger advantage:** Both M52 and 07K use 60-2 crank trigger wheels with VR sensors. MaxxECU trigger type (`N-1 missing tooth`) is **identical** on both. Only the crank angle offset calibration differs — significantly reducing 07K tune bring-up time.
+**Trigger advantage:** Both M52 and 07K use 60-2 crank trigger wheels. MaxxECU trigger pattern (`N-1 missing tooth`) is **identical** on both. The M52 crank is a VR sensor; the 07K crank is a Hall sensor ([the07k.wiki](https://the07k.wiki/wiki/Standalone_Management)), so the MTune trigger input changes to Digital (Hall, opto) alongside the crank angle offset calibration.
 
 ---
 

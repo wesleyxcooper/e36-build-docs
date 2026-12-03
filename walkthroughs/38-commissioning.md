@@ -74,7 +74,7 @@ The shop dyno tune (MaxxECU 07K map, flex fuel scaling, 8HP shift calibration) i
 ### Step 4 — Verify Crank Angle Offset (MTune, Engine Off → Crank-No-Start Test)
 
 13. **Verify trigger setup in MTune before cranking for start:**
-    - Crank → VR input, **N-1 / 60-2 pattern**
+    - Crank → **Digital (Hall, opto) input**, **N-1 / 60-2 pattern**
     - Cam → **Hall / HOME input**, +5V supply type
     - See `34-ecu-harness-final.md` Step 7 for full trigger setup procedure.
     > ⚠️ **Pitfall:** The 07K crank trigger offset must be calibrated before the first start. This is a software setting (Trigger Setup → Crank Angle Offset); incorrect offset = no-start or very rough running. If the offset was not calibrated during harness finalization, do it now with a timing light against a degree wheel while cranking (injectors disabled) before enabling fuel. Source: `E36_DIY_Build_Checklist.md` line 778.
