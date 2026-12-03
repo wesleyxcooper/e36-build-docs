@@ -122,7 +122,7 @@ This walkthrough covers removing the M52 interim engine and installing the Phase
     - iABED baffled oil pan (already pre-installed — confirm)
     - Pierburg CWA400 mounting bracket (if pre-mounting; wire after install)
     - Alternator (bolt to 07K alternator mount bosses)
-    - Fluidampr 551211 crank pulley (installed at Phase 2b)
+    - TTRS/RS3 damper `07K105243H` crank pulley (installed at Phase 2b)
 
 21. **Swap starter:** Remove the Phase 1 George W. Hill adapter + N54 starter from the M52 (if reusing the adapter). Install `068911024GX` VW longitudinal starter directly to the 07K block — this is the correct starter for a longitudinal 07K; it bolts directly without the Hill adapter.
     > ⚠️ **Pitfall:** The N54 starter used in Phase 1 on the M52 is NOT the correct starter for the 07K. `068911024GX` (or OEM equivalent `068911024H`) is the VW longitudinal unit. Wrong starter = no engagement or damaged ring gear.

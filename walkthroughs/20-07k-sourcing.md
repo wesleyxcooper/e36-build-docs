@@ -203,7 +203,7 @@ The in-hand engine is the parts donor and mock-up block. The replacement long bl
 | Water pump `07K121011B` | Keep; Euromotive removes the impeller, housing stays | Housing is the coolant inlet to the block; the EWP handles pumping. Pulley bearing must spin freely. See plan Water Pump row |
 | Crank/cam position sensors, coil packs | Keep | Reused by MaxxECU harness |
 | Intake manifold, stock cam, valve cover, spare head | Sell | IE manifold, TTRS cam and BBG billet cover are spec'd |
-| Cast crank `101F`, stock rods/pistons, stock springs/retainers/lifters, stock exhaust valves, crank pulley | Scrap or sell as a stock-rebuild lot | Replaced by SPA forged internals, Supertech valvetrain, Ferrea solid shims, Fluidampr |
+| Cast crank `101F`, stock rods/pistons, stock springs/retainers/lifters, stock exhaust valves, crank pulley | Scrap or sell as a stock-rebuild lot | Replaced by SPA forged internals, Supertech valvetrain, Ferrea solid shims, TTRS/RS3 damper |
 | Block | Keep as mock-up block | Test-fit mounts, adapter plate, turbo clocking, manifold clearance; rust scale and re-tapped threads are irrelevant for fit checks |
 | Alternator | None on engine — buy reman or take from replacement pullout | — |
 

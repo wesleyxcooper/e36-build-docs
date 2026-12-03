@@ -118,7 +118,7 @@ These bolt onto the completed sealed longblock at home:
 - BBG billet valve cover + rear coolant flange — owner installs after longblock delivery
 - Boost Brothers longitudinal intake manifold
 - LPS phenolic intake gasket
-- Fluidampr 551211 harmonic damper
+- TTRS/RS3 harmonic damper `07K105243H`
 - LPS 07K titanium exhaust stud kit (install at Phase 3 manifold fitment)
 - VR6 OBD2 throttle body (021133064A)
 - MaxxECU 07K engine harness (owner-built — install after swap)

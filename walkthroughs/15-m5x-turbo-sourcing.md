@@ -186,7 +186,7 @@ Combined: ~60A for AC + EPS alone, before MaxxECU, PMU16, SPAL fan, and CWA50 au
 
 ### Accessory belt drive
 
-**07K path:** No stock accessory drive in longitudinal E36 orientation; Fluidampr 551211 replaces OEM damper. Power steering pump, AC compressor, and alternator all require separate provisions.
+**07K path:** No stock accessory drive in longitudinal E36 orientation; the TTRS/RS3 damper `07K105243H` replaces the OEM damper. Power steering pump, AC compressor, and alternator all require separate provisions.
 
 **M5x turbo path:** OEM belt drive retained for alternator and mechanical water pump. OEM AC compressor removed at turbo install and replaced with the PD2-18012AJA electric compressor (see `37-ac.md`) — the OEM compressor is not in the belt path. EPS conversion (Phase 1) also removes the PS pump. Remaining belt drive: alternator + mechanical water pump only. Confirm correct shorter belt part number with no PS pump and no AC compressor pulley — measure after teardown or call Turner Motorsport/VAC with the specific M52 application.
 

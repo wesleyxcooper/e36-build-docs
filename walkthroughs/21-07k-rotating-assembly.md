@@ -57,7 +57,7 @@ These bolt onto the completed sealed longblock at home — Euromotive does not h
 - BBG billet valve cover + rear coolant flange — owner installs after delivery
 - Boost Brothers longitudinal intake manifold — see `25-07k-air.md`
 - LPS phenolic intake gasket — see `25-07k-air.md`
-- Fluidampr 551211 harmonic damper (install after longblock is on stand at home)
+- TTRS/RS3 harmonic damper `07K105243H` (Fluidampr 551211 is the alternative pending 07K fitment confirmation; install after longblock is on stand at home)
 - LPS 07K titanium exhaust stud kit (install at Phase 3b manifold fitment)
 - MaxxECU 07K engine harness (owner-built — see `26-07k-harness.md`)
 
@@ -126,9 +126,13 @@ If any clearance is out of range, stop and call the machine shop. Do not press o
 
 Piston ring end gaps must be checked and filed to spec for your bore diameter before rings are installed. Pre-gapped rings from the kit are set for the stock bore. If the block was bored even 0.010" over, the gaps are wrong.
 
-### 7 — Fluidampr installation (owner — after longblock delivery)
+### 6b — Piston-to-valve (PTV) clearance with the TTRS/CEPA intake cam (before the head is closed)
 
-Install Fluidampr 551211 ([$501.99 at Real Street Performance](https://www.realstreetperformance.com/brand/fluidampr)) after the longblock is returned. Replaces the OEM crank pulley entirely (fluid-viscous damper + belt drive in one unit). Critical on two counts: (1) the stock 07K BGP crank pulley has no harmonic damping — at 9,000 RPM this accelerates crank and thrust bearing wear; (2) in longitudinal orientation, torsional crank vibration causes the accessory belt to walk off — documented in the 944/968 07K swap community.
+Confirm PTV clearance with the SPA pistons, the TTRS/CEPA intake cam at its maximum VVT advance, and the head gasket thickness actually being fitted. Use a degree wheel and clay, as in `16-m5x-rotating-assembly.md` step 10, and have Euromotive sign off on the measured clearance. SPA's valve relief depth is not documented in this plan — ask SPA for it before the order is placed. Reference: the NA M52B28 build in `36-gearing-powerband.md` had Alien Engineering cut deeper valve pockets for cams with more than 6 mm of lift and gave up a little compression to get the clearance.
+
+### 7 — Harmonic damper installation (owner — after longblock delivery)
+
+Install the TTRS/RS3 damper `07K105243H` (~$100–150 used) after the longblock is returned. Replaces the OEM crank pulley entirely (viscous damper + belt drive in one unit). Fluidampr 551211 is the alternative; its catalogue does not list the 07K, so confirm fitment with Fluidampr before ordering. Critical on two counts: (1) the stock 07K BGP crank pulley has no harmonic damping — at 9,000 RPM this accelerates crank and thrust bearing wear; (2) in longitudinal orientation, torsional crank vibration causes the accessory belt to walk off — documented in the 944/968 07K swap community.
 
 > ⚠️ **Pitfall:** Knock sensor torque directly affects frequency response — both 07K knock sensors must be torqued to **20 Nm** with a torque wrench. Over- or under-torque causes incorrect knock detection. Do not use an impact driver.
 
@@ -183,7 +187,7 @@ At 9,000 the ~600 g reciprocating package (piston + pin + rings + small-end shar
 - **Forged crank is a hard gate** — VW cast cranks are graphite-flake iron (not nodular): 2–3.5% elongation, density inconsistency, more flex under torsion → harmonic amplitude → bearing-film breakdown at 5,500 g reversals ([vwcrisisline crank metallurgy](https://www.vwcrisisline.com/single-post/2017/07/05/what-sets-us-apart-quality-crankshafts-and-connecting-rods)). Cast crank in hand is the HOLD; forged `07K105101E` required.
 - **Rod bolts are the fuse** — 33 kN/cycle lives in two bolts per cap. SPA800 bolt rating at 9,000 RPM is an open confirmation with SPA (see parts table above; I19/ARP 625 is the >800 hp community spec).
 - **Solid lifter conversion mandatory** — hydraulic lifters pump up past ~8,500 (07K Wiki); Ferrea shim conversion in head build covers it.
-- **Fluidampr mandatory** — stock crank pulley has no harmonic damping; belt toss + crank/thrust wear in longitudinal orientation is documented.
+- **Upgraded damper mandatory (TTRS/RS3 `07K105243H`, or a Fluidampr confirmed to fit)** — stock crank pulley has no harmonic damping; belt toss + crank/thrust wear in longitudinal orientation is documented.
 - **LPS oil pump mod mandatory** — stock pump cavitates above ~8,000 (`24-07k-oil-system.md`).
 
 **Duty-cycle context:** fatigue is cycle-counted. Limiter bursts at 9k mid-drift = thousands of cycles per event — survivable for this spec. Sustained 9k pulls are where cast cranks and stock pumps die — exactly what the forged-crank HOLD and LPS mod gate.
