@@ -97,6 +97,8 @@ This walkthrough covers the complete air and boost system: SPA TMW22 top-mount e
 
 16. Send annotated Blender routing reference + scan to downpipe fabricator. Budget ~$400–600 custom fab. Request ceramic coating on manifold and downpipe simultaneously (one shop trip; ~$150–300 for both).
 
+    > **TODO (after the 07K, turbo and downpipe are mocked up in the car):** decide whether to add formed stainless heat shields with ceramic insulation. Check line of sight from the manifold, turbo and downpipe to the RHD steering rack and its seals, brake lines, the firewall and nearby wiring, and shield only what sits within about 100 mm of hot parts. Use the 3D scan to template the shapes. DEI's [Weld-On Stainless Steel Exhaust Heat Shield Kit](https://www.designengineering.com/weld-on-stainless-steel-exhaust-heat-shield-kit/) (SKU 10228 / 10760: 316 stainless sheet, 6 mm ceramic fiber insulation rated 2,200°F, optional rechargeable spot welder) is on a waiting list with no published price; formed sheet stainless is the alternative.
+
 ### FMIC Re-Pipe
 
 17. The CXRacing FMIC core carries forward. **All Phase 3a aluminum piping is unusable** — the G25-660 RR compressor outlet position is different from the Phase 3a turbo location (if Phase 3a was run). Fabricate new charge piping:
