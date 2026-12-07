@@ -148,7 +148,7 @@ Left/right and driver/passenger are LHD-centric and ambiguous in an RHD build. A
   - Source alongside M3 hubs if doing a 5-lug upgrade — same donor car, save on shipping
   - > ⚠️ **Pitfall:** Non-M E36 and M3 spindles look very similar. Confirm with seller they're pulling from an actual M3 — wrong part wastes the geometry benefit of the swap entirely.
   - **Reference:** [MRT Engineering Geometry Guide p.4](https://mrtengineering.fi/pages/the-ultimate-front-suspension-geometry-guide-for-bmw-e30-e36-e46-by-mrt-engineering-page-4) for KPI/caster delta between spindle variants
-- [ ] 🔧 **Install offset FCAB** when fitting Revshift kit — use **offset variant** (not centered)
+- [ ] 🔧 **Install offset FCAB** when fitting Revshift kit — use **offset variant** (not centered), **80A Street (black)** hardness
   - Offset FCAB adds ~1° caster on non-M control arms. Low cost, reversible.
   - Non-M E36 uses centered FCABs from factory. M3 used offset eccentric FCABs. Installing offset bushings in non-M brackets is a direct swap — same inner diameter.
   - **Revshift part:** Specify "offset" at order time — Revshift sells both centered and offset for E36
@@ -158,12 +158,12 @@ Left/right and driver/passenger are LHD-centric and ambiguous in an RHD build. A
   - Adds caster offset on top of FCAB to reach 6–7° total caster
   - **Camber note:** Do NOT use strut tops as primary camber adjustment — tilting the strut changes KPI. Use lower strut mount spacers (~0.3° camber change per 1mm, no KPI change) for static camber setting. Strut tops are for caster.
   - > ⚠️ **Pitfall:** Many alignment shops will default to using the camber plates to set camber and leave caster alone. Communicate explicitly: "Set camber via lower spacers, set caster via strut top position."
-- [ ] 🔧 **Install SLR Mini Kit** ([slrspeed.com](https://slrspeed.com/products/e36-m3-bmw-mini-kit-roll-center-steering-quickening-angle-kit-for-both-drift-race)) — $805.04
-  - Replaces outer ball joint with Teflon-lined spherical bearing; adds SLR steering plate + adjustable Ackermann system + SLR Lollipop FCAB
+- [ ] 🔧 **Install SLR Mini Kit** ([slrspeed.com](https://slrspeed.com/products/e36-m3-bmw-mini-kit-roll-center-steering-quickening-angle-kit-for-both-drift-race)) — $663.38 with the Lollipop FCAB option set to None (the Revshift offset FCAB stays)
+  - Replaces outer ball joint with Teflon-lined spherical bearing; adds SLR steering plate + adjustable Ackermann system
   - **35mm roll center correction** + bump steer tuning baked in
   - **Steering quickening ~40%** (28–30% fewer turns lock-to-lock) — the main street tradeoff; will feel noticeably more responsive at highway speeds
   - **Ackermann setting:** Set to **Race position** for street use (positive Ackermann = natural behavior). Flip to **Drift position** for track sessions (zero Ackermann = parallel wheels at lock).
-  - **At order:** Specify M3 knuckles + your control arm type — SLR requires this info to configure the lollipop correctly
+  - **At order:** Specify M3 knuckles, set Lollipop FCAB to None, and confirm your control arm type with SLR
   - **Compatible with M3 knuckles.** Do NOT substitute Wisefab if running M3 knuckles — Wisefab is explicitly incompatible.
   - > ⚠️ **Pitfall:** Steering quickening is real and permanent (until kit is removed). Budget one session to re-calibrate your inputs before pushing hard — particularly for highway lane changes.
   - > ⚠️ **Pitfall:** SLR may hold the order until you confirm your control arm type. Reply to their email promptly.

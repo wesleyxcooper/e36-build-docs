@@ -11,9 +11,9 @@
 | --- | --- | --- |
 | E36 M3 front spindles/uprights — Left | `31212227907` · eBay used (1996–1999 E36 M3 or 1996–2002 Z3M) | ~$150–300 (pair) |
 | E36 M3 front spindles/uprights — Right | `31212227908` · eBay used (same sources) | (see above) |
-| Revshift offset FCAB | [revshift.com](https://revshift.com/products/full-bushing-kit-bmw-e36) — specify "offset" at order | Included in bushing kit |
+| Revshift offset FCAB | [revshift.com](https://revshift.com/products/full-bushing-kit-bmw-e36) — specify "offset" and 80A Street (black) hardness at order | Included in bushing kit |
 | Ground Control (or Vorshlag) adjustable strut tops / camber plates | Ground Control or Vorshlag | ~$350–500 |
-| SLR Mini Kit | [slrspeed.com](https://slrspeed.com/products/e36-m3-bmw-mini-kit-roll-center-steering-quickening-angle-kit-for-both-drift-race) | $805.04 |
+| SLR Mini Kit | [slrspeed.com](https://slrspeed.com/products/e36-m3-bmw-mini-kit-roll-center-steering-quickening-angle-kit-for-both-drift-race) | $663.38 with the Lollipop FCAB option set to None |
 
 ## Tools
 
@@ -46,7 +46,7 @@
 3. 🔧 Install offset FCAB when fitting Revshift kit — use **offset variant** (not centered).
    - Offset FCAB adds ~1° caster on non-M control arms. Low cost, reversible.
    - Non-M E36 uses centered FCABs from factory. M3 used offset eccentric FCABs. Installing offset bushings in non-M brackets is a direct swap — same inner diameter.
-   - **Revshift:** Specify "offset" at order time — Revshift sells both centered and offset for E36.
+   - **Revshift:** Specify "offset" at order time — Revshift sells both centered and offset for E36. Choose **80A Street (black)**: slightly stiffer than OEM rubber with no increase in NVH. 95A Track adds noticeable NVH and 75D Drift is comparable to Delrin ([Revshift](https://revshift.com/products/offset-control-arm-bushings-bmw-e30-e36-z3)). Revshift suggests a set screw to prevent the offset bushing rotating.
    > ⚠️ **Pitfall:** If the Revshift bushing can spin in its retainer after install, this is a known issue with poly offset FCABs. Fix: roughen the outer diameter of the bushing slightly with sandpaper before pressing in. Ref: [FCP Euro FCAB install guide](https://www.fcpeuro.com/blog/how-to-install-revshift-offset-fcabs-bmw-e30-e36-z3)
 
 ### Step 3 — Adjustable Strut Tops / Camber Plates 🔧 DIY with specialty tools
@@ -58,13 +58,13 @@
 
 ### Step 4 — SLR Mini Kit 🔧 DIY with specialty tools
 
-5. 🔧 Install SLR Mini Kit ([slrspeed.com](https://slrspeed.com/products/e36-m3-bmw-mini-kit-roll-center-steering-quickening-angle-kit-for-both-drift-race)) — $805.04.
-   - Replaces outer ball joint with Teflon-lined spherical bearing; adds SLR steering plate + adjustable Ackermann system + SLR Lollipop FCAB.
+5. 🔧 Install SLR Mini Kit ([slrspeed.com](https://slrspeed.com/products/e36-m3-bmw-mini-kit-roll-center-steering-quickening-angle-kit-for-both-drift-race)) — $663.38 with the Lollipop FCAB option set to **None** (the Step 2 Revshift offset FCAB stays in the car); shipping is calculated at checkout.
+   - Replaces outer ball joint with Teflon-lined spherical bearing; adds SLR steering plate + adjustable Ackermann system.
    - **35mm roll center correction** + bump steer tuning baked in.
    - **Steering quickening ~40%** (28–30% fewer turns lock-to-lock) — the primary street tradeoff; will feel noticeably more responsive at highway speeds.
    - **Ackermann setting:** Set to **Race position** for street use (positive Ackermann = natural behavior). Flip to **Drift position** for track sessions (zero Ackermann = parallel wheels at lock).
    - **Compatible with M3 knuckles.** Do NOT substitute Wisefab if running M3 knuckles — Wisefab is explicitly incompatible.
-   - **At order:** Specify M3 knuckles + your control arm type — SLR requires this info to configure the lollipop correctly.
+   - **At order:** Specify M3 knuckles, set Lollipop FCAB to None, and confirm your control arm type with SLR.
    > ⚠️ **Pitfall:** Steering quickening is real and permanent (until kit is removed). Budget one session to re-calibrate your inputs before pushing hard — particularly for highway lane changes.
    > ⚠️ **Pitfall:** SLR may hold the order until you confirm your control arm type. Reply to their email promptly.
 

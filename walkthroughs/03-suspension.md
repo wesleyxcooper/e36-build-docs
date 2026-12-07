@@ -39,7 +39,7 @@
 
 ### Poly Bushings 🔧 DIY with specialty tools
 
-2. 🔧 Install Revshift full poly bushing kit throughout. Use the **offset FCAB variant** — see 04-front-geometry for the FCAB install detail; the offset is geometry-critical and must be specified at order time.
+2. 🔧 Install Revshift full poly bushing kit throughout. Use the **offset FCAB variant** in 80A Street (black) hardness — see 04-front-geometry for the FCAB install detail; the offset is geometry-critical and must be specified at order time.
    > ⚠️ **Pitfall:** Poly bushings require grease at install and periodic re-greasing. Dry poly bushings squeak constantly and wear unevenly. Use the Revshift-supplied grease or equivalent poly-compatible lubricant.
 
 ### M3 Trailing Arm Swap 🔧 DIY with specialty tools
