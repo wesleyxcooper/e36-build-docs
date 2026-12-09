@@ -168,12 +168,14 @@ This section documents what changes or stays the same on the M5x turbo build vs 
 
 **140A alternator upgrade is mandatory.** The OEM M50/M52 alternator is 90–120A. This build adds two high-current loads the OEM alternator cannot support:
 
-- **PD2-18012AJA electric AC compressor: ~50A** (`37-ac.md` lines 14 and 92)
+- **PD2-18012AJA electric AC compressor: ~50A typical running draw, ~100A at rated capacity** (`37-ac.md`)
 - **EPS controller (KIT-33): ~10A** (`13-eps.md` line 53)
 
 Combined: ~60A for AC + EPS alone, before MaxxECU, PMU16, SPAL fan, and CWA50 auxiliary pump. A 90–120A OEM alternator cannot supply the full load at idle. The Bosch AL0739X (140A) is the drop-in upgrade — same bracket, same mounting points, no fabrication.
 
-**Spec:** Bosch AL0739X, 140A, BMW PN `12311744567`. Confirmed fit: M50, M52, S50, S52, all E36 6-cyl, E34 525i. Drop-in replacement on the same bracket and mounting points — no fabrication. Note: requires 55mm alternator pulley; reuse existing if already 55mm, or source a 55mm pulley separately.
+**Spec:** Bosch AL0739X, 140A, BMW PN `12311744567`. Confirmed fit: M50, M52, S50, S52, all E36 6-cyl, E34 525i. Drop-in replacement on the same bracket and mounting points — no fabrication.
+
+**Pulley ratio at redline:** alternator RPM = engine RPM × (crank pulley diameter ÷ alternator pulley diameter). OEM crank pulley is 129 mm ([Turner 11281735358](https://www.turnermotorsport.com/p-25072-11281735358-genuine-bmw-part/)); OEM alternator pulley is 55 mm ([BimmerWorld 12311432988](https://www.bimmerworld.com/Engine/Alternators/Alternator-Pulley-D55mm-E36-E46-E39-Z3-BMW-12311432988.html)). Ratio ≈ 2.35 → ~18,800 alternator RPM at 8,000, ~19,900 at 8,500, ~21,100 at 9,000. Published limits: 18,000 (Delco-style, Hitachi, Tuff Stuff) and 20,000 (Denso-style) per [Hitachi](https://www.hitachi-automotive.us/download/Catalog/ENG-REF-G-L002%20Rev1%20ALR%20RMP%20Warning.pdf) and [Powermaster](https://www.powermasterperformance.com/media/instructions/Race3_how_to_choose_race_alt.pdf). No Bosch AL0739X max-RPM rating found; confirm with Bosch. Keep alternator RPM ≤ 18,000 at redline, which needs a ratio ≤ 2.25 at 8,000 RPM or ≤ 2.12 at 8,500 RPM (larger alternator pulley or smaller crank groove). The VAC ATI damper kit includes its own billet crank pulley; get its groove diameter from VAC before choosing the alternator pulley. A larger alternator pulley lowers alternator output at idle; check the AL0739X output at idle RPM against the electrical load (see `37-ac.md`).
 
 | Source | Price | Core charge |
 | :--- | :--- | :--- |
