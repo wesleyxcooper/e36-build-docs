@@ -77,7 +77,15 @@ The chain tensioner is the fix for the nut backing off — it eliminates the cha
 
 Welding the sprocket nut is a zero-cost insurance step at assembly time — if VAC is willing to do it while the pan is already off, it adds nothing to the job. It is not required if the chain tensioner is properly installed, but there is no downside to doing it.
 
-> **TODO:** Monitor [@tech53](https://www.instagram.com/tech53/) for release of the bolt-on oil pump chain tensioner (production validation confirmed Nov 2026, prototype testers being recruited). If available before longblock drop-off at VAC, replace the drill/tap kit selection with this — oil pan removal only, no block modification required. Check [tech-53.com/collections/all](https://tech-53.com/collections/all) and Instagram before ordering any drill/tap kit.
+> **TODO:** Monitor [@tech53](https://www.instagram.com/tech53/) for release of the bolt-on oil pump chain tensioner. The first prototype batch shipped to testers on 2026-12-10 ([Tech53 post](https://www.instagram.com/p/DgyK7p2HTy_/)); no price or release date is published. Install per Tech53: remove oil pan and oil pump sprocket, slide in the tensioner, secure with the supplied low-profile hardware, pull the preload tab. If available before longblock drop-off at VAC, replace the drill/tap kit selection with this — oil pan removal only, no block modification required. Check [tech-53.com/collections/all](https://tech-53.com/collections/all) and Instagram before ordering any drill/tap kit.
+>
+> **TODO — investigate before choosing Tech53 over the drill/tap kits** (ask via Tech53's Prototype Tester Program DM):
+> - Fitment on an **iron-block M52/M50** (the post says only "BMW"; commenters mention M54).
+> - Compatibility with the **VAC M50/M52 Oil Pump Upgrade Kit**, which replaces the pump shaft and sprocket and ships its own retaining hardware ([VAC](https://store.vacmotorsports.com/vac-motorsports-oil-pump-upgrade-kit-bmw-m50m52s50s52-p1041.aspx)).
+> - **Oil pan clearance** with the Turner baffle kit or VAC windage tray (`19-m5x-oil-system.md`).
+> - Tensioner type and whether preload holds at 8,000–9,000 RPM, versus the production BMW S50/S54 tensioner in the Hack kit.
+> - Price, release date, and test data from the tester program.
+> - Decision rule: the bolt-on is only worth switching to if it matches the S50/S54 tensioner's function; the install-ease benefit is small when the engine is already apart at VAC.
 
 ---
 

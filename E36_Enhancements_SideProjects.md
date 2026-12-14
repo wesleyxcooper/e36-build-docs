@@ -317,6 +317,15 @@ Mounts on the hardtop's roof above the rear glass. It is separate from the trunk
 
 > **Verdict for this build:** The Phase 1 188mm path (Garagistic brace with M14 bolt, VAC billet cover, Revshift diff bushings, BimmerWorld subframe reinforcement, Born2Drift halfshafts) addresses both documented mount failure modes without welding the subframe. Option A trades that for a welded bracket, custom axles, and no evidence that it prevents mount failures; take it only if you want the larger ring gear for its own sake.
 
+### Option C — Nissan 350Z (Z33) Diff in an E36 (Investigate)
+
+> **TODO — investigate:** A drift E36 with a Z33 (350Z) rear end appears in a [Nathan Makovec reel](https://www.instagram.com/p/DguFN8shi2u/) (on-screen text: "100% Best Mod on my E36" / "350Z Rear end taking all the abuse"). The reel shows a finned Z33 diff and cover under the car. It names no kit, ratio, mounting method or axles, and commenters ask him to make a kit. Items to find out:
+> - How the diff is mounted (custom subframe fabrication, an adapter bracket, or a commercial kit) and which axles it runs.
+> - Whether an off-the-shelf kit exists. Closest references found: [Sikky E36 quick-change subframe kit $1,679.99](https://www.sikky.com/product/bmw-e36-quick-change-differential-subframe-kit), [Inline Pro S2000/350Z/370Z diff conversion kit $3,595](https://inlinepro.com/products/inline-pro-s2000-nissan-350-370z-rear-diff-conversion-kit-diff-not-included) (S2000 application, diff not included), [GKTech Z33 dual-stud diff cover $309](https://us.gktech.com/products/z33-350z-z34-370z-rz34-extended-dual-stud-diff-cover). None is confirmed as what the reel uses.
+> - Available Z33 ratios and LSD type against the 8HP's gearing and the 3.46/3.15 188mm plan.
+> - Whether it would displace the Born2Drift halfshaft kit (fitment is listed for "All E36 models with 188 differential") and the Garagistic brace, VAC cover and Revshift bushings stack.
+> - Another reported route in the reel's comments: an E34 Type 210 diff with fabrication and E32/E34 axles (compare with Option A).
+
 ---
 
 ## Cat-Back Exhaust  [EXHAUST]
@@ -603,6 +612,33 @@ Treadstone ([treadstoneperformance.com](https://www.treadstoneperformance.com)) 
 **Existing — Dry Break AN Quick-Disconnect ([catalogue](https://www.treadstoneperformance.com/quick-disconnect/c3365)):** Self-sealing on disconnect (no drip/spill when popped apart). Covers -6AN, -8AN, -10AN, -12AN pairings. Alternative to the Dyme PRO/SPEC E-Type documented above — same application (turbo oil feed/drain, oil cooler lines), different manufacturer. Dyme is the better-characterized option for this build; Treadstone is a secondary source if Dyme is out of stock.
 
 **Coming soon — Charge Pipe Quick-Release Fittings:** The Sep 2026 Instagram post ("Introducing our latest project — Quick Release Fittings") previews a no-wrench connector for charge piping (silicone coupler/boost pipe connections), not AN fittings. This fills a gap the Dyme system doesn't cover — the FMIC-to-intake-manifold charge pipe connections currently use silicone couplers + worm gear clamps. Check back at [treadstoneperformance.com](https://www.treadstoneperformance.com) for the release. Potentially useful at the intercooler outlet and throttle body inlet where quick turbo/charge pipe removal is an advantage at the track.
+
+---
+
+### DeatschWerks Locking Quick-Disconnect AN Fittings — Fuel  [PLUMBING · FUEL]
+
+[DeatschWerks](https://deatschwerks.com/blogs/news/locking-quick-disconnect-an-fittings) (announced 2026-12-04): 33 fittings in 6AN, 8AN and 10AN. The female half is a swivel PTFE hose end (straight, 45°, 90° or 180°); the male half comes in flare, ORB, NPT and female-flare versions. Female halves only mate with DeatschWerks male halves. Rated for gasoline and ethanol/E85; sold for sanctioned competition use ([tech sheet 6-02-12xx-B](https://deatschwerks.com/collections/locking-quick-disconnect-an-fittings)). The -10AN feed line is PTFE-lined braided, so the hose ends fit (`e36-wiring/fuel-pump-hanger-reference.md`).
+
+| -10AN part | Price |
+| :---- | :---- |
+| Female swivel PTFE hose end, straight (6-02-1202-B) | $36 |
+| Female swivel PTFE hose end, 45° / 90° | $64 |
+| Female swivel PTFE hose end, 180° | $69 |
+| Female to 10AN male flare adapter (6-02-1214-B) | $29 |
+| Male QD to 10AN male flare (6-02-1224-B) | $14 |
+| Male QD to 10AN ORB male (6-02-1221-B) | $14 |
+
+One -10AN disconnect with a straight hose end is about $50 ($36 + $14); with a 90° end about $78.
+
+**Candidate location:** one disconnect on the -10AN feed near the engine bay, to make the M52-to-07K fuel re-plumb and engine pulls cleaner (`walkthroughs/32-fuel-injection.md`). Not recommended at the Radium hanger swivel (direct ORB thread, tight tank tunnel), the OEM-barb return line, or any oil, ATF or coolant circuit; the published ratings cover fuel only.
+
+> **TODO — investigate before buying** (DeatschWerks tech support, 405-217-0701, techsupport@deatschwerks.com):
+> - Pressure rating (feed runs about 43.5 psi base, regulated up to 75 psi max on the Aeromotive 13129).
+> - Flow data for the male half and the full assembly at the E85 flow this build needs.
+> - Whether the locking fittings are dry-break or leak fuel on disconnect (the older DeatschWerks QDs are sold as dry-break; the new sheet does not say).
+> - Whether the oil, ATF or coolant circuits are rated at all (sheet lists fuels only).
+> - Confirm the feed hose is PTFE-lined at purchase.
+> - Compare against [Dyme PRO/SPEC](https://www.dymepsi.com/pro-spec) (documented above) for the same disconnect: it publishes FKM dual O-rings, burst resistance up to 10,000 psi, and fuel/oil/coolant/brake/power steering coverage. Check whether its compression fittings fit the PTFE-lined braided feed line and whether the E85 O-ring option is available.
 
 ---
 
