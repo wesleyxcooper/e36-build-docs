@@ -274,7 +274,7 @@ Left/right and driver/passenger are LHD-centric and ambiguous in an RHD build. A
   - **Power-up relay circuit — design before install:** TCU main 12V (GT150 pin A) must be live 10–15s **before** the wakeup signal (pin B) is applied. If both are on the same ignition-switched fuse, the TCU partially fails to initialize and SEQ mode won’t function. Use a power-hold relay: main 12V constant or long-hold; wakeup = key-on only.
   - **This harness stays untouched at the 07K swap.** It connects MaxxECU → 8HP TCU via CAN. The same MaxxECU and the same gearbox remain — only the engine harness changes.
   - > Reference: [MaxxECU 8HP Installation & Wiring](https://www.maxxecu.com/webhelp/advanced-8hp-installation_and_wiring.html)
-- [ ] ✅ Flash/reflash 8HP via Yanhua ACDP-2 tool (rent ~$138 or buy ~$738)
+- [ ] ✅ Flash/reflash 8HP via Yanhua ACDP-2 tool (rent ~$200/week + $425 refundable deposit or buy ~$738)
   - > ⚠️ **Pitfall:** The flash procedure must be done before CAN control will function. Rent the tool if possible — single use in this build.
 - [ ] ✅ Install HPR Setrab 8HP oil cooler kit
 - [ ] ✅ Order custom 1-piece driveshaft ([Seems Legit Garage](https://www.seemslegitgarage.com/product-page/single-piece-driveshaft)) — $1,350; send exact measurement from trans output to diff input at ride height
