@@ -126,9 +126,24 @@ Font reference: [Barbie Medium](https://fontmeme.com/fonts/barbie-medium-font/) 
 
 ### Rear Spoiler / Wing Options  [EXTERIOR]
 
-Two directions documented. Reference look: a flush-mount body-color slab sitting directly on the trunk's trailing edge — i.e., the **base/pedestal of a Class II (LTW/GT-style) wing run bare** without the top blade, risers, or gurney flap. Second option: the **AC Schnitzer Type-II 3-piece rear deck spoiler**.
+Primary: the **Arcade Ultra Design "Low Tail v1" trunk wing (E36 coupe version, carbon fiber)**. Secondary: a **Class II (LTW/GT-style) wing base** run bare. Also documented: the **AC Schnitzer Type-II 3-piece rear deck spoiler**.
 
-#### Option 1 — Class II / LTW-style wing base (flush slab look)
+#### Option 1 (primary) — Arcade Ultra "Low Tail v1" Trunk Wing
+
+Low-profile trunk wing from [@arcadeultra_](https://www.instagram.com/p/Df0CjoSmvKq/) (that post shows the E46 sedan version; the E36 version is a separate listing). Designed from high-resolution 3D scans and CAD, 3D-printed prototypes used to verify fitment, molds complete and production underway per the Dec 8 2026 listing update.
+
+| Item | Detail |
+| :---- | :---- |
+| **Selected** | [Arcade Ultra E36 Coupe 'Low Tail v1'](https://arcadeultra.com/products/pre-order-e36-coupe-low-tail-v1-trunk-wing), **carbon fiber, $299.99** (pre-order price, first batch of 15; fiberglass/gelcoat is $199.99) |
+| Lead time | Carbon is made to order, 3-4 weeks; the listing also quotes 4-8 weeks for pre-orders |
+| Convertible | No E36 convertible listing. Coupe and sedan only; cabrio decklid fitment is unconfirmed, ask Arcade Ultra before ordering |
+
+- Prices and stock are from the search-indexed product pages; arcadeultra.com returned 403 to a direct fetch, so confirm price at checkout.
+- Heavy wings want upgraded trunk struts (see strut note under Option 2).
+
+#### Option 2 (secondary) — Class II / LTW-style wing base (flush slab look)
+
+Reference look: a flush-mount body-color slab sitting directly on the trunk's trailing edge, i.e. the **base/pedestal of a Class II (LTW/GT-style) wing run bare** without the top blade, risers, or gurney flap.
 
 The Class II spoiler family (318is Class II, M3 GT, M3 Lightweight/LTW, Clubsport "GT2") is modular: a body-color **base** bolts to the trunk edge, the interchangeable **top blade** mounts on it, optional **riser blocks** raise the blade, and a **gurney flap** caps the trailing edge. The base alone presents as a flat slab directly on the decklid. Anatomy + OEM PNs per [bmwe36.it GT/LTW guide](https://www.bmwe36.it/e36-info/info-sugli-spoiler-gt-ltw/):
 
@@ -158,7 +173,7 @@ The Class II spoiler family (318is Class II, M3 GT, M3 Lightweight/LTW, Clubspor
 - Abrahams Motorsport historically sold riser *blocks* alone ($129/pair for low→high conversion) per [bimmerforums LTW replica thread](https://www.bimmerforums.com/forum/showthread.php?1593277-The-definitive-E36-LTW-Spoiler-Replica-Thread%2Fpage13=).
 - Trunk strut note (rare36parts): heavy spoilers want 610N struts — OEM PN `51242264448`.
 
-#### Option 2 — AC Schnitzer Type-II 3-Piece Rear Deck Spoiler
+#### Option 3 — AC Schnitzer Type-II 3-Piece Rear Deck Spoiler
 
 The period ACS part — center blade + two end sections, flush-mount slab profile. Reference car: Jonathan Huang's Dakar Yellow E36 M3 convertible ([FCP Euro feature, Apr 2019](https://www.fcpeuro.com/blog/ac-schnitzer-e36-s3-sport-m3-dinan-supercharged) / [MotorMavens](https://motormavens.com/ac-schnitzer-e36-m3-convertible-dinan-supercharger/)) — genuine ACS 3-piece sourced from Canada.
 

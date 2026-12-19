@@ -77,6 +77,33 @@ Four controller products exist for controlling the ZF 8HP from an aftermarket EC
 
 ---
 
+## Reference: 8HP Dimensions, Weight, and Durability Upgrade
+
+**Length and weight vs a Nissan CD009 (350Z 6-speed manual).** Measured and weighed on camera in [@d_p_u_k's CD009 vs 8HP reel](https://www.instagram.com/p/DhDLVNwiZWR/):
+
+| | ZF 8HP | Nissan CD009 |
+| --- | --- | --- |
+| Bellhousing face to start of output flange | **685 mm** | 740 mm |
+| Weight | **88 kg (~194 lb) with torque converter** | 62 kg (~137 lb) |
+| Overdrive | Double (0.667 top gear) | Single |
+
+- The 8HP is 55 mm shorter than the CD009 but 26 kg heavier, so the transmission jack and two-person lift in the procedure are not optional.
+- The 685 mm figure runs from the unit's own bellhousing face to the flange. It varies with the donor and the hardware on the unit: BMW and Dodge cases and bellhousings differ, this build's Dodge Ram AWD unit adds the DomiWorks AWD→RWD adapter at the output, and the engine-side adapter plate or Ultim8HP interface adds length at the front. The Dodge unit's TMU adds lateral width until it is deleted (Pre-Swap step 4). Measure the finished stack (plate + case + AWD→RWD adapter) before sizing the driveshaft.
+
+**Optional durability upgrade: Pure Drivetrain Solutions (PDS) ZF 8HP70 build.** This is a rebuild service on your own unit, not a new transmission. Prices are from the resellers [Speed Logic](https://speedlogicauto.com/products/zf-8hp70-stage-2-transmission-rebuild) and [Rockford Speed](https://www.rockfordspeed.com/products/zf-8hp70-transmission-upgrade); PDS publishes no rated torque capacity or lead time.
+
+| Stage | Price |
+| --- | --- |
+| Stage 1 | $5,999 |
+| Stage 2 (billet super alloy hub drives, upgraded clutches and steels throughout, heat-treated hard-anodized baskets, upgraded valve body seals, modified cog drives/shafts for lubrication) | $9,999 |
+| Stage 3 | $14,999 |
+| High-stall race torque converter add-on (Stage 2) | +$1,750 sending your core / +$2,250 buying a core |
+
+- Not included: freight both ways and the core. The Dodge 8HP70 already in hand ($700) can serve as the core.
+- Field evidence: [KIES Motorsports](https://www.instagram.com/p/Dg-MwbsuXMA/) reports a G80 M3 on a PDS Stage 2 transmission and converter, and says another Stage 2 car has held 1,000 hp with many track passes since 2022-2023 ([full video](https://youtu.be/5Am3dl913Zc)). That is the shop's claim, not a published rating.
+
+---
+
 ## Procedure
 
 ### Pre-Swap (Bench)
