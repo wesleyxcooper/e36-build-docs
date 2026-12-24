@@ -124,6 +124,14 @@ Font reference: [Barbie Medium](https://fontmeme.com/fonts/barbie-medium-font/) 
 > | **Nizo Motorsports** | Queens, NYC | Full custom fabrication (steel, aluminum, titanium, carbon fiber), widebody conversions, fender flares. European-friendly. | [nizomotors.com](https://www.nizomotors.com/services/customization/) |
 > | **Custom Import Performance** | East Stroudsburg, PA (Poconos) | Foreign/import specialist, collision + custom bodywork. Worth a call — European focus and Poconos proximity. | (570) 476-9484 · [customimportperformance.com](https://www.customimportperformance.com/) |
 
+### Front Fender Cutout — Arch Pressure Relief  [EXTERIOR · AERO]
+
+| Component | Specification | Cost | Notes |
+| :---- | :---- | :---- | :---- |
+| **Front Fender Cutout** | **ST Trackparts E36 Fender Cutout** — [st-trackparts.com/products/bmw-e36-fender-cutout](https://st-trackparts.com/products/bmw-e36-fender-cutout) | €299.99 cutout only · €339.99 with replacement side moulding strip · €349.99 with fender add-on · €389.99 with both | Fiber-reinforced plastic insert that vents turbulent air out of the front wheel arches, reducing lift and adding front-end grip. Optional fender add-on guides the exiting air along the side of the car; optional replacement moulding strip avoids cutting the original trim. Fits all E36 body styles including the Cabrio. Original fenders only; requires cutting the fenders. Motorsport product — a clean finish needs additional bodywork and paint. |
+
+**Interaction with the E46 front arch graft (above):** the cutout is cut into the original E36 front fender, so template and cut it in the same fabrication session as the front E46 arch graft — after the grafted arch is welded and blended, before filler and paint — so the existing body-work and paint hours cover it. Confirm with ST Trackparts that the widened, grafted arch edge does not interfere with the cutout outline before ordering. The Fitmentlab bolt-on overfender row above is a separate path; confirm outlet clearance with ST if the two are combined.
+
 ### Rear Spoiler / Wing Options  [EXTERIOR]
 
 Primary: the **Arcade Ultra Design "Low Tail v1" trunk wing (E36 coupe version, carbon fiber)**. Secondary: a **Class II (LTW/GT-style) wing base** run bare. Also documented: the **AC Schnitzer Type-II 3-piece rear deck spoiler**.
@@ -342,6 +350,17 @@ Mounts on the hardtop's roof above the rear glass. It is separate from the trunk
 > - Another reported route in the reel's comments: an E34 Type 210 diff with fabrication and E32/E34 axles (compare with Option A).
 
 ---
+
+## Oil System — Dry Sump  [OIL]
+
+For sustained high-angle drifting beyond what the Turner baffle kit can handle on the M5x (see `walkthroughs/19-m5x-oil-system.md`). Phase 3a follow-on, not a Phase 3a requirement. The kits below are M50/M52/S50/S52 only and do not carry to the 07K; the 07K path uses the iABED baffled pan (Phase 2b CSV).
+
+| Component | Specification | Cost | Notes |
+| :---- | :---- | :---- | :---- |
+| **Dry Sump Kit** | **VAC Motorsports Billet Dry Sump Kit, BMW M50/M52/S50/S52** — [VAC product page](https://store.vacmotorsports.com/vac-motorsports-billet-dry-sump-kit-bmw-m50m52s50s52-p2691.aspx) | **$6,499.95 base** | Billet oil pan by Dailey Engineering, Dailey 4-stage pump, pump drive pulley, two pump belts, crank drive pulley and gear, hardware. No tank included. |
+| **Kit options** | Billet oil filter housing · inline filter · 3 or 4 gallon tank · tank brackets · vacuum regulator | $479.95 · $179.95 · $849.95 (3 gal) or $1,799.95 (4 gal with filter) · $99.95 · $239.95 | Base kit with the 3-gallon tank, billet housing, inline filter, brackets and regulator ≈ **$8,350** before shipping, install labor and lines. |
+| **Dry Sump Kit (Peterson pump, alt.)** | **VAC Motorsports Dry Sump Kit, BMW M50/M52/S50/S52/S54** — [VAC product page](https://store.vacmotorsports.com/vac-motorsports-dry-sump-kit-bmw-m50m52s50s52s54-p75.aspx) | Not captured | Peterson 4-stage pump, pulleys, bracket, belts and scavenge filters; pan sold separately. |
+| **E36-specific pans** | ARE (Automotive Racing Equipment) | Not priced | Named in `walkthroughs/19-m5x-oil-system.md`; no source or price recorded. |
 
 ## Cat-Back Exhaust  [EXHAUST]
 
@@ -745,6 +764,7 @@ The 07K dressed (~349 lbs) is lighter than the M52B25 dressed (366–390 lbs dep
 | :---- | :---- | :---- | :---- |
 | **Headlights** | **Depo or Hella E36 projector retrofit / angel eye housing** | $150–400 | OEM E36 halogen units are dim. Projector retrofit + H7 HID or LED significantly improves visibility. Morimoto LF500 projectors are popular for custom retrofits. |
 | **Headlights (alt: Roundel Parts MLED 2.0)** | **Roundel Parts E36 Morimoto MLED 2.0 retrofit, built inside the stock Euro housing. Options: complete kit with OEM NOS ZKW or Depo Euro glass headlights; DIY kit for headlights you already own** | Complete kit: $995 (Depo) / $1,800 (NOS ZKW), +$65 for matched LED high beam. DIY kit: $699.99 | Choose US 9005/9006 or Euro round connector, LHD or RHD (DIY kit). Modern output with a stock look; no external modules. Sources: [complete kit](https://roundel-parts.com/products/e36-complete-morimoto-mled-2-0-kit), [DIY kit](https://roundel-parts.com/products/pre-order-e36-zkw-depo-mled-diy-retrofit-kit). Euro housings are deeper than US-spec and can interfere with some intake or supercharger piping ([BimmerWorld](https://www.bimmerworld.com/Lighting/Headlamps/E36-Euro-Headlight-Left-E36-318i-323i-325i-328i-M3-BMW-63121393271.html)). |
+| **Headlights (alt: Lightwerkz send-in service)** | **Lightwerkz E36 Projector Retrofit Service (Euro Bosch lights)** — Morimoto MLED 2.0 Bi-LED projectors, iris shrouds, error cancellers, high beam splitters and labor, installed in your own Euro Bosch headlight assemblies | $1,025 (product page) / $1,125 (services collection page), plus shipping to Lightwerkz | Sources: [service page](https://lightwerkz.net/products/lightwerkz-bmw-e36-projector-retrofit-service-euro-bosch-lights), [services collection](https://lightwerkz.net/collections/lightwerkz-projector-retrofit-services). Send-in service with a lead time before Lightwerkz requests the lights; free return shipping is excluded. Euro Bosch assemblies only — ZKW lights cannot be used. The page does not state RHD support; confirm with Lightwerkz before sending housings. Lightwerkz also lists the Roundel complete and DIY kits above ([complete kit](https://lightwerkz.net/products/e36-complete-morimoto-mled-2-0-kit), [DIY kit](https://lightwerkz.net/products/pre-order-e36-zkw-depo-mled-diy-retrofit-kit)). |
 | **Tail Lights** | **Depo smoked / clear lens swap** | $100–200 | Euro-spec clear tails are a common clean-up mod on E36 convertibles |
 | **Reverse Light** | Already addressed by MaxxECU GPO (Phase 1) — but bulb upgrade to LED is trivial | ~$10–20 | |
 | **Backup Camera** | Any compact reversing camera wired to reverse light relay output | $30–100 | The MaxxECU GPO reverse light circuit (Phase 1) already provides a switched trigger — zero additional wiring needed for the camera power. Mount camera to license plate surround or rear bumper. Display via a small mirror-mount screen or integrated into dash. |

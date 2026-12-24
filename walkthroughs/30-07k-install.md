@@ -33,6 +33,39 @@ This walkthrough covers removing the M52 interim engine and installing the Phase
 
 ---
 
+## 07K and 8HP Bellhousing Pattern
+
+The 07K uses the VW four-cylinder (1.8T) bellhousing pattern, with one clearance issue at the rear timing cover. Neither 8HP adapter vendor lists the 07K, so the fit is not yet confirmed.
+
+**Evidence:**
+
+| Source | Claim |
+| :---- | :---- |
+| [Rennlist 07K swap thread, p.16](https://rennlist.com/forums/944-turbo-and-turbo-s-forum/803341-vw-audi-07k-2-5l-20v-i5-swap-thread-16.html) (thread author, Apr 2018) | "1.8T is the same as 07K (but different from the earlier I5's)." The 07K's cam chain housing on the back of the engine interferes with Audi dual-pattern longitudinal bellhousings (01A/01E). |
+| [Audizine 07K turbo swap thread](https://www.audizine.com/threads/07k-turbo-swap-any-takers.904241/) (Aug 2020) | "1.8T flywheels are the same bolt pattern as the 07K." A 1.8T starter works if trimmed; an 01E bellhousing needs trimming for the vacuum pump hump. |
+| [Fabless Manufacturing 07K swap kit](https://www.fablessmanufacturing.com/products/engine-swap-kit-vw-mk3-2-5l-07k) | Pairs the 07K with MK4 02A/02J (1.8T/2.0L) transmissions; a small amount of grinding is required where the MK4 bellhousing meets the MK5 block. |
+| [JNC 0° BMW E36/E46/E34/E39 gearbox plate](https://jncswap.com/products/bmw-e36-e46-gearbox-vw-1-9-tdi-1-8t) | Lists the 07K 5-cylinder with the 1.8T and 1.9 TDI, VW engine dowel distance 306 mm. |
+| [Wilkie reel (Instagram)](https://www.instagram.com/p/DhNxu_eRwXb/) | 07K on a Getrag 220 via a JNC 1.9 TDI plate cut to fit the 07K pattern, Passat 1.8T flywheel, pressure plate and starter, 228 mm BMW disc. |
+
+**Photos and write-ups of the bellhousing modification (all on Audi 01E/02J transmission bellhousings, not flat adapter plates):**
+- [Project Pad — Brendan's 07K CQ rally car](https://theprojectpad.com/viewtopic.php?t=3087) (Jan 2019): photo gallery "01E Transmission Modifications / Bellhousing Mods". Shows the top of an 01E bellhousing cut away, the bellhousing outline traced in marker onto the 07K rear timing cover (stamped 07K 109 211 C), 1/8" plates TIG-welded over the resulting openings, and a test fit. The builder reports about 1.5 hours total, mostly measuring and test fitting.
+- [Audizine — 2.5L I5 swap](https://www.audizine.com/threads/2-5l-i5-swap.681165/): the top two bellhousing mounting holes on the 01E are shaved off and the top of the transmission trimmed to bolt up to the 07K.
+- [quattroworld — shave bellhousing to clear timing cover on 07K](https://forums.quattroworld.com/tt/msgs/299342.phtml) (2016): same pattern, bellhousing shaved to clear the timing cover.
+- [Race3 07K longitudinal transmission cut template](https://www.race3.ca/product-page/01e-07k-transmission-cut-template): $88 CAD 3D-printed template to trace where to cut an 01E (B4/B5) or 0A3/02X (B6/B7) bellhousing. For Audi transmissions only.
+- No photos or tutorial found for relieving a flat adapter plate (such as the JNC plate Wilkie cut) or for fitting an 8HP bellhousing to the 07K. The Fabless Manufacturing page asks customers to contact them for grinding photos.
+
+**8HP adapter kits that exist for the 1.8T pattern (none lists the 07K):**
+- Adamat ADM-VQ18T-8HP4575 — [Adamat](https://www.adamat.com.pl/en/vw-group-1-8t-2-0tfsi-1-9tdi-2-0tdi-swap-kit-adapter-plate-flywheel-bmw-zf-8hp45-8hp50-8hp70.html): €764.28 net, 37.5 mm plate, billet flywheel, 1.8T/2.0TFSI/1.9TDI/2.0TDI, crank version chosen at order (6-bolt or 8-bolt), starter Bosch 1986S00760.
+- DomiWorks VW 1.8T/1.9T — [DomiWorks](https://www.domi-works.com/en-gb/products/vw-1-8t-1-8t-to-bmw-8hp-45-50-70-75-n47-n57-b57-b58-s58-adapter-kit): €1,143.95, 33 mm plate, SS2541 billet flywheel.
+- Both list only the N57 bellhousing pattern (8HP70/75 N57, 8HP50/51 B58/B48, 8HP75 B57, 8HP76 S58). N63 and Dodge 8HP70 patterns are not listed. VR6 kits are separate products with a different pattern.
+
+**Before ordering an adapter:**
+- [ ] Measure the Phase 2b 07K crank flange bolt count and rear-face dowel spacing.
+- [ ] Ask Adamat and DomiWorks whether the 1.8T 8HP kit fits the 07K: crank flange (6 vs 8 bolt), dowel spacing, starter, and cam chain housing clearance against the plate thickness.
+- [ ] Measure how far the 07K rear timing cover (07K 109 211 C) protrudes past the engine's rear face and compare it to the adapter plate thickness (Adamat 37.5 mm, DomiWorks 33 mm) to see whether the plate or the 8HP bellhousing needs relief; Wilkie cut his JNC plate to fit.
+
+---
+
 ## Tools
 
 - Engine crane + load leveler

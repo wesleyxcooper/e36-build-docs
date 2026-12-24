@@ -15,7 +15,7 @@ The M50/M52 wet sump oil system has two known failure modes that require address
 
 2. **Turbo oil feed and drain routing** — the turbo requires a pressurized oil feed (with inline restrictor) and a gravity drain back to the sump. These are not present on the stock engine and must be added.
 
-The dry sump system (ARE, Peterson, etc.) is the best solution for sustained high-angle drifting — but the cost (~$3,000–5,000 for a full dry sump setup) is appropriate for later phases. For Phase 3a, address starvation with the Turner baffle kit and run an accumulator if needed.
+The dry sump system (ARE, Peterson, etc.) is the best solution for sustained high-angle drifting — but the cost (VAC's M50/M52 billet kit is $6,499.95 base before options; see `E36_Enhancements_SideProjects.md`, Oil System — Dry Sump) is appropriate for later phases. For Phase 3a, address starvation with the Turner baffle kit and run an accumulator if needed.
 
 ---
 
@@ -81,7 +81,7 @@ The Mishimoto MMOCF-BMW oil cooler kit from Phase 1 (`09-coolant.md`) carries ov
 
 ## Future: Dry Sump
 
-For high-angle sustained drifting beyond the Turner baffle kit's capability, a full dry sump system is the next step. ARE (Automotive Racing Equipment) makes E36-specific dry sump pans. Budget ~$3,000–5,000 for a complete dry sump installation (pan, pump, tank, lines, drive). Document this in `E36_Enhancements_SideProjects.md` as a Phase 3a follow-on, not a build requirement for Phase 3a completion.
+For high-angle sustained drifting beyond the Turner baffle kit's capability, a full dry sump system is the next step. ARE (Automotive Racing Equipment) makes E36-specific dry sump pans. VAC Motorsports' M50/M52 billet kit is $6,499.95 base, about $8,350 with tank and options, before install labor; see `E36_Enhancements_SideProjects.md`, Oil System — Dry Sump. Phase 3a follow-on, not a build requirement for Phase 3a completion.
 
 ---
 
