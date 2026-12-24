@@ -6,6 +6,16 @@ Planning documents and bill-of-materials CSVs for the E36 restomod build.
 > - **Intake side** = RHD passenger side = same side as the M52/07K intake manifold and throttle body.
 > - **Exhaust side** = RHD driver side = same side as exhaust manifold, downpipe, and OEM front power distribution box.
 
+> **8HP compatibility — cross-reference the MaxxECU list before buying:** MaxxECU supports GEN1 8HP45/70/90 only, RWD output only (no transfer-case control), and only the Bosch TCU IDs on its [8HP hardware identifier list](https://www.maxxecu.com/webhelp/advanced-8hp-hardware_identifier.html); several IDs are listed as NOT SUPPORTED. The TCU ID is inside the transmission (mechatronic), so it cannot be read before purchase; MaxxECU reads it with the ACDP-2 identification step once the unit is in hand ([reflash procedure](https://www.maxxecu.com/webhelp/advanced-8hp-reflash_procedure.html)).
+>
+> Before buying any unit:
+> 1. Record the donor make, model, year, and VIN if available.
+> 2. Record the ZF Stückliste number, any other case engravings, and the barcode sticker (photos from the seller).
+> 3. Cross-reference the donor vehicle against the example vehicles on the MaxxECU list. Start-stop donors are most likely supported; the 2011 F11 550i, 2013 F07 540i, and 2013 F13 650 are listed as NOT SUPPORTED.
+> 4. Read the second digit group of the ZF Stückliste number (`1087 0xx xxx`): `014` is the 8HP70 HIS variant (start-stop, a good sign); `010` is the non-start-stop 8HP70; `020` / `024` are X (AWD, transfer case) and must be avoided ([Transmida](https://www.transmida.lt/en/automatic-transmission-parts/zf-2/8hp70-8hp70x-ga8hp70h-ga8hp70z-his)). HIS is ZF's hydraulic impulse storage accumulator fitted to start-stop units ([ZF](https://web.archive.org/web/20090719174513/www.zf.com/corporate/en/products/innovations/8hp_automatic_transmissions/lower_consumption/lower_consumption.html)). This is a hint, not proof, and it does not give the Bosch TCU ID. See "Reading the ZF case tag" in the project plan for the full number decoding.
+>
+> Once the unit is in hand, confirm the TCU ID with the ACDP-2 identification read before any flash. If the ID is not listed, contact MaxxECU support; the list only covers IDs they have seen.
+
 ## Planning Docs
 - [Project Plan](E36_9000RPM_Project_Plan_Verified.md)
 - [DIY Checklist](E36_DIY_Build_Checklist.md)

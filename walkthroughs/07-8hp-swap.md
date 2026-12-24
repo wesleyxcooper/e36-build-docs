@@ -32,6 +32,14 @@ Four controller products exist for controlling the ZF 8HP from an aftermarket EC
 
 ---
 
+## Path Ranking
+
+| Option | Path | Unit | Notes |
+| --- | --- | --- | --- |
+| 1 | BMW 8HP70Z N63 (RWD), MaxxECU native, DomiWorks N63 adapter kit | 1a–1c (see "Alternate donor" below) | Parts for this path are marked "BMW N63 path" in the table below. |
+| 2 (backup) | Dodge RWD Charger/Challenger Scat Pack 6.4L 8HP70, SLG M5x→Dodge adapter kit | 2a–2c (see "Backup donor" below) | Parts marked "Dodge path". No AWD→RWD adapter needed for an RWD car unit. |
+| 3 (do nothing) | Ram 1500 4WD 8HP70 already in hand | FB-R1 | Needs the DomiWorks AWD→RWD adapter (SKU 22005004). |
+
 ## Parts
 
 | Part | PN / Source | Cost |
@@ -60,8 +68,35 @@ Four controller products exist for controlling the ZF 8HP from an aftermarket EC
 | SLG 8HP Park-Lock Kit — manual park release without engine/hydraulic power | **Dodge unit (in hand):** [SLG Dodge 8HP Park-Lock Kit](https://www.seemslegitgarage.com/product-page/dodge-8hp-park-release-kit) — Standard or GT handle, from $200. **BMW unit (if switching to N63):** [SLG BMW 8HP Park-Lock Kit](https://www.seemslegitgarage.com/product-page/bmw-park-lock-kit) — GT handle sold out as of Oct 2026; Standard may be available; check back-in-stock. GT variant adds a locking arm that positively holds the release position (useful for trailer loading, alignment, tow-off-track without an assistant holding the handle). Both kits: 6061 aluminum transmission-side components, black anodized; steel zinc-coated cable stay. | From $200 (Dodge) |
 | DCT Shifter E36 *(order at 8HP commissioning — not needed before swap)* | [dctshifter.com](https://dctshifter.com/) — 270GT Aluminum / 290GTE Carbon / 390GT | $454 |
 | MaxxECU 8HP GEN1 CAN harness #2287 | [MaxxECU store](https://www.maxxecu.com/store/gearbox/8hp/maxxecu-8hp-gen1-cable-harness) / [LPS](https://lpsfab.com/products/maxxecu-8hp-gen1-cable-harness-bmw-8hp-shifter) | ~$368.61 |
+| Pre-flashed MaxxECU TCU — only if the donor TCU ID is not on the MaxxECU list (GEN1 8HP45 / 8HP70 only) | [Rocket Speed Shop](https://rocketspeedshop.com/products/8hp45-8hp70-tcu-with-maxxecu-binary-5-flash) (used Bosch `0260550074`, Binary 5, 2 in stock Dec 23 2026) · [Zed Performance](https://shop.zedperformance.co.uk/maxxecu-8HP45-8HP70-tcu-control-unit) £259.99 · [PVE](https://www.p-v-e.co.uk/product/maxxecu-preflashed-tcu/) £298.80. Rocket's photo shows the connector sleeve and its stainless clip attached; confirm they are included. Swapping the TCU means removing the mechatronic from the case, then the TCM from the valve body ([ZF ServiceLine 8HP45](https://avtgr.ru/upload/iblock/cd0/xoacsmmx6fj0xvjjv1ldw6m6r8aul5sa/8HP45.pdf), [Sonnax Zip Kit instructions](https://d2q1ebiag300ih.cloudfront.net/uploads/part/4590/ZF8-ZIP-IN.pdf?v=1702921063515)); reassemble with the seal kit in the next row. Before refitting the pan, terminal tip to sleeve end should measure about 37 mm; a badly seated or aged sleeve causes intermittent communication faults and leaks ([NZ Wiring](https://nzwiring.com/gearbox-conversions/8hp-conversion/8hp-troubleshooting/), [Gearbox Insider](https://gearboxinsider.com/blog/zf-8hp-mechatronic-sleeve-leak/)). | $382 |
+| ZF mechatronic seal kit — needed whenever the mechatronic comes out (guiding sleeve, adapter and double ring gaskets, sealing tube) | `1087.298.412` (8HP45/70) or `1087.298.413` (HIS) ([ZF Aftermarket](https://aftermarket.zf.com/media/master/downloads/zfa_transmissions_seal_kits_flyer_en.pdf)) · [eBay #840185469899](https://www.ebay.com/itm/840185469899) | ~$42–$59 |
+| Mail-in TCU flash (alternative to ACDP-2 rental) — supported TCU IDs only | [Nalu Performance](https://naluperformance.com/products/8hp-mechatronics-firmware-flashing-service) — no warranty, no refunds, shipping both ways at your cost | $150 |
 | ISO mini relay (reverse light) | Bosch `0 332 209 150` or equivalent — 12V coil, ≥10A contact | — |
 | 1N4007 flyback diode (×2: relay coil + VANOS solenoid) | Electronics supply | < $1 |
+
+### Alternate donor: BMW 8HP70Z N63 (RWD) — current candidates
+
+Prices and stock checked Dec 23 2026. For this path use the DomiWorks N63 adapter kit, the Hill starter adapter (or SLG starter adapter), an N54-pattern flexplate only if the kit does not include the flywheel, and a 96 mm or 110 mm output flange matched to the donor (see Parts above).
+
+| Rank | Seller / stock | Donor | Miles | Price | Contact | Confirm before buying |
+| --- | --- | --- | ---: | ---: | --- | --- |
+| 1a | Chuck's Auto Parts Solutions, Douglassville PA · `C26J58` · [part page](https://www.chucksparts.com/parts/BMW/BMW_550I/C26J58/2015/TRANSMISSION+_TRANSAXLE/1003804623?tag=1003804623) | 2015 BMW 550i RWD, VIN `WBAKN9C54FD961348`, BMW PN `24008605570` | 94,000 | $425 In Stock (eBay [#820347522167](https://www.ebay.com/itm/820347522167) $760.85, free freight) | 484-925-0904 / 484-925-1099 | Unit on shelf, pickup, torque converter included, ZF tag, casting number, barcode sticker |
+| 1b | Orthodox Auto Parts, Philadelphia PA · `6F0012` (car-part.com) | 2015 BMW 550i 4.4L AT, tested | 118,000 | $420.25 | 215-344-8299 / 215-867-2888 | RWD (`GA8HP70Z`, not `X`), torque converter, ZF tag, casting number, barcode sticker, VIN |
+| 1c | Orthodox Auto Parts, Philadelphia PA · `6F2318` (car-part.com) | 2015 BMW 650i 4.4L AT, tested | 85,000 | $420.25 | 215-344-8299 / 215-867-2888 | Same as 1b; MaxxECU lists the 2013 F13 650 as NOT SUPPORTED, so confirm the VIN and build date |
+
+ZF tag second digit group on `1087 0xx xxx`: `014` = 8HP70 HIS (start-stop, a good sign for MaxxECU support); `010` = non-start-stop; `020` / `024` = X (AWD, transfer case) — avoid ([Transmida](https://www.transmida.lt/en/automatic-transmission-parts/zf-2/8hp70-8hp70x-ga8hp70h-ga8hp70z-his)). The Bosch TCU ID cannot be read before purchase; confirm it with the ACDP-2 identification read before any flash.
+
+### Backup donor: Dodge RWD 8HP70 (Charger/Challenger Scat Pack 6.4L) — current candidates
+
+Facebook Marketplace, Philadelphia PA, checked Dec 23 2026. Use the SLG M5x→Dodge adapter kit, SLG starter adapter and Guru Dodge mount (Dodge path parts above). The 6.4L is an 8HP70 ([ATSG](https://atsg.gzdiagnostics.com/BOOKS/ZF8HP45-55-70.pdf)).
+
+| Rank | Seller | Donor | Miles | Price | Listing | Confirm before buying |
+| --- | --- | --- | ---: | ---: | --- | --- |
+| 2a | Lilt Oz (21 ratings, joined 2015) | 2017 Scat Pack 6.4L | 30,000, with torque converter | $600 OBO | [FB listing](https://www.facebook.com/marketplace/item/1078218008409598/) | VIN, ZF tag, casting number, RWD with no transfer case |
+| 2b | Jay Douglas (6 ratings, joined 2012) | Scat Pack 6.4L (year not stated) | 40,000 | $600 (was $750) | [FB listing](https://www.facebook.com/marketplace/item/1320107936868832/) | Year, VIN, torque converter, ZF tag, RWD |
+| 2c | Lilt Oz | Charger Scat Pack 6.4L | 73,000, with torque converter | $1,000 OBO | [FB listing](https://www.facebook.com/marketplace/item/1025691176914459/) | Same as 2a |
+
+The listings do not show a VIN. The VIN gives year, model, engine and drive, which are the keys on the MaxxECU list: Dodge Charger 2018 (8HP70) and Challenger Hellcat 2016 (8HP90) are TCU ID `1034420267`, Dodge RAM Classic 5.7 2020 RWD and Dodge Charger 2021 are `1034420288`, both supported ([MaxxECU hardware identifier](https://www.maxxecu.com/webhelp/advanced-8hp-hardware_identifier.html)). Confirm the actual ID with the ACDP-2 read before any flash.
 
 ---
 
